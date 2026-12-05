@@ -1,0 +1,14 @@
+[
+  { "id": "mi-nuoc-trung", "name": "Mì tôm nước trứng", "category": "Mì", "description": "Nước dùng đậm đà, trứng gà", "price": 15000, "icon": "🍜" },
+  { "id": "mi-nuoc-xuc-xich", "name": "Mì tôm nước xúc xích", "category": "Mì", "description": "Kèm xúc xích thơm ngon", "price": 20000, "icon": "🍜" },
+  { "id": "mi-tron-trung", "name": "Mì tôm trộn trứng", "category": "Mì", "description": "Sốt trộn vừa vị, trứng ốp la", "price": 20000, "icon": "🍲" },
+  { "id": "mi-tron-xuc-xich", "name": "Mì tôm trộn xúc xích", "category": "Mì", "description": "Best-seller cày game", "price": 25000, "icon": "🍝" },
+  { "id": "vien-chien", "name": "Viên chiên (phần 5 cây)", "category": "Đồ chiên", "description": "Chiên giòn kèm tương ớt", "price": 30000, "icon": "🍢" },
+  { "id": "xuc-xich-chien", "name": "Xúc xích chiên (phần 2 cây)", "category": "Đồ chiên", "description": "Ăn vặt siêu cuốn", "price": 20000, "icon": "🌭" },
+  { "id": "topping", "name": "Topping mì / trứng / xúc xích", "category": "Đồ chiên", "description": "Gọi thêm vào tô mì", "price": 5000, "icon": "🥚" },
+  { "id": "vien-chien-le", "name": "1 viên chiên gọi thêm", "category": "Đồ chiên", "description": "Thêm lẻ từng cây", "price": 5000, "icon": "🍡" },
+  { "id": "nuoc-loc", "name": "Nước lọc ướp lạnh", "category": "Thức uống", "description": "Tặng kèm khi nạp 30k", "price": 5000, "icon": "💧" },
+  { "id": "nuoc-ngot", "name": "Nước ngọt các loại", "category": "Thức uống", "description": "Sting, Coca, Pepsi, 7Up...", "price": 13000, "icon": "🥤" },
+  { "id": "tra-tac", "name": "Trà tắc mát lạnh", "category": "Thức uống", "description": "Pha tươi giải nhiệt", "price": 15000, "icon": "🍋" },
+  { "id": "bo-huc", "name": "Bò Húc (Redbull)", "category": "Thức uống", "description": "Tăng lực tỉnh táo leo rank", "price": 17000, "icon": "⚡" }
+]

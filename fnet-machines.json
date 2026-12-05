@@ -1,0 +1,402 @@
+[
+  {
+    "machineName": "MAY01",
+    "number": 1,
+    "status": "occupied",
+    "userId": 4788,
+    "enterDate": "2026-12-06",
+    "enterTime": "02:48:23",
+    "timeUsed": 130,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY02",
+    "number": 2,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:56:35",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY03",
+    "number": 3,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:01:22",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY04",
+    "number": 4,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:42:23",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY05",
+    "number": 5,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:42:26",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY06",
+    "number": 6,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "02:23:46",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY07",
+    "number": 7,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "00:01:43",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY08",
+    "number": 8,
+    "status": "occupied",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "03:10:38",
+    "timeUsed": 107,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY09",
+    "number": 9,
+    "status": "occupied",
+    "userId": 5685,
+    "enterDate": "2026-12-06",
+    "enterTime": "02:48:24",
+    "timeUsed": 130,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY10",
+    "number": 10,
+    "status": "occupied",
+    "userId": 750,
+    "enterDate": "2026-12-06",
+    "enterTime": "02:47:25",
+    "timeUsed": 130,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY11",
+    "number": 11,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "03:05:10",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY12",
+    "number": 12,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "03:05:12",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY13",
+    "number": 13,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:07:22",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY14",
+    "number": 14,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:03:34",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY15",
+    "number": 15,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "22:20:42",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY16",
+    "number": 16,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "20:14:52",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY17",
+    "number": 17,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:03:14",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY18",
+    "number": 18,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "00:45:08",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY19",
+    "number": 19,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:25:54",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY20",
+    "number": 20,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:31:34",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY21",
+    "number": 21,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:31:18",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY22",
+    "number": 22,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:31:16",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY23",
+    "number": 23,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:28:20",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY24",
+    "number": 24,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:20:12",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY25",
+    "number": 25,
+    "status": "occupied",
+    "userId": 14846,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:38:22",
+    "timeUsed": 438,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY26",
+    "number": 26,
+    "status": "occupied",
+    "userId": 2097,
+    "enterDate": "2026-12-06",
+    "enterTime": "01:20:30",
+    "timeUsed": 217,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY27",
+    "number": 27,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:32:17",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY28",
+    "number": 28,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:31:52",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY29",
+    "number": 29,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:46:12",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY30",
+    "number": 30,
+    "status": "occupied",
+    "userId": 21058,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:03:16",
+    "timeUsed": 34,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY31",
+    "number": 31,
+    "status": "occupied",
+    "userId": 4211,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:06:15",
+    "timeUsed": 351,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY32",
+    "number": 32,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:41:38",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY33",
+    "number": 33,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:54:17",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY34",
+    "number": 34,
+    "status": "occupied",
+    "userId": 21530,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:01:39",
+    "timeUsed": 354,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY35",
+    "number": 35,
+    "status": "occupied",
+    "userId": 21233,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:53:43",
+    "timeUsed": 302,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY36",
+    "number": 36,
+    "status": "occupied",
+    "userId": 8583,
+    "enterDate": "2026-12-05",
+    "enterTime": "23:08:26",
+    "timeUsed": 349,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY37",
+    "number": 37,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "03:32:35",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY38",
+    "number": 38,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "03:32:04",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY39",
+    "number": 39,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-05",
+    "enterTime": "21:47:10",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  },
+  {
+    "machineName": "MAY40",
+    "number": 40,
+    "status": "available",
+    "userId": null,
+    "enterDate": "2026-12-06",
+    "enterTime": "02:08:55",
+    "timeUsed": 0,
+    "syncedAt": 1796507898433
+  }
+]

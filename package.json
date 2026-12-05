@@ -1,0 +1,51 @@
+{
+  "name": "hem-gaming",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "next start",
+    "dev": "next dev",
+    "api": "node server.js",
+    "sync:fnet": "node scripts/sync-fnet.js",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "check": "node --check server.js && node --check pos-store.js && node --check pc-store.js && node --check pc-booking-store.js && node --check food-order-store.js && node --check food-payment-store.js && node --check fnet-members-store.js && node --check fnet-machines-store.js && node --check scripts/sync-fnet.js && node --check widget.js && node --check admin.js && node --check admin-business.js && node --check admin-login.js && node --check lucky-box-core.js && node --check lucky-box.js && node --check test/server.test.js && node --check test/fnet-members-store.test.js && node --check test/fnet-machines-store.test.js && node --check test/sync-fnet.test.js && node --check test/food-orders.test.js && node --check test/food-payment-store.test.js && node --check test/pos-store.test.js && node --check test/pc-store.test.js && node --check test/pc-booking-store.test.js && node --check test/lucky-box-core.test.js && node --input-type=module --check < main.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.26.1",
+    "next": "^16.4.6",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "vietqr": "^1.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/canvas-confetti": "^1.6.4",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}

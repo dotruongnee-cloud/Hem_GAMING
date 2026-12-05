@@ -1,0 +1,243 @@
+[
+  {
+    "number": 1,
+    "status": "available",
+    "updatedAt": 1796495400450,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 2,
+    "status": "available",
+    "updatedAt": 1796495400600,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 3,
+    "status": "available",
+    "updatedAt": 1796495400783,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 4,
+    "status": "available",
+    "updatedAt": 1796495400864,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 5,
+    "status": "available",
+    "updatedAt": 1796495400970,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 6,
+    "status": "available",
+    "updatedAt": 1796495401051,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 7,
+    "status": "occupied",
+    "updatedAt": 1795940150284,
+    "zone": "Dàn Thường",
+    "gamingSessionId": "a918c305-9236-4315-b073-b76846318037"
+  },
+  {
+    "number": 8,
+    "status": "available",
+    "updatedAt": 1796495401130,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 9,
+    "status": "available",
+    "updatedAt": 1796495401208,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 10,
+    "status": "available",
+    "updatedAt": 1796495401376,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 11,
+    "status": "available",
+    "updatedAt": 1796495401456,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 12,
+    "status": "available",
+    "updatedAt": 1796495401538,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 13,
+    "status": "available",
+    "updatedAt": 1796495401613,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 14,
+    "status": "available",
+    "updatedAt": 1796495401689,
+    "zone": "Dàn Thường"
+  },
+  {
+    "number": 15,
+    "status": "available",
+    "updatedAt": 1796495401764,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 16,
+    "status": "available",
+    "updatedAt": 1796505476872,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 17,
+    "status": "available",
+    "updatedAt": 1796495401912,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 18,
+    "status": "available",
+    "updatedAt": 1796495401989,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 19,
+    "status": "available",
+    "updatedAt": 1796495402064,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 20,
+    "status": "available",
+    "updatedAt": 1796495402138,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 21,
+    "status": "available",
+    "updatedAt": 1796495402213,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 22,
+    "status": "available",
+    "updatedAt": 1796495402290,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 23,
+    "status": "available",
+    "updatedAt": 1796495402366,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 24,
+    "status": "available",
+    "updatedAt": 1796495402438,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 25,
+    "status": "available",
+    "updatedAt": 1796495402511,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 26,
+    "status": "available",
+    "updatedAt": 1796495402592,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 27,
+    "status": "available",
+    "updatedAt": 1796495402665,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 28,
+    "status": "available",
+    "updatedAt": 1796495402741,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 29,
+    "status": "available",
+    "updatedAt": 1796495402823,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 30,
+    "status": "available",
+    "updatedAt": 1796495402899,
+    "zone": "Dàn VIP"
+  },
+  {
+    "number": 31,
+    "status": "available",
+    "updatedAt": 1796495402975,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 32,
+    "status": "available",
+    "updatedAt": 1796495403047,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 33,
+    "status": "available",
+    "updatedAt": 1796495403122,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 34,
+    "status": "available",
+    "updatedAt": 1796495403202,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 35,
+    "status": "available",
+    "updatedAt": 1796495403400,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 36,
+    "status": "available",
+    "updatedAt": 1796495403474,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 37,
+    "status": "available",
+    "updatedAt": 1796495403547,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 38,
+    "status": "available",
+    "updatedAt": 1796495403621,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 39,
+    "status": "available",
+    "updatedAt": 1796495403695,
+    "zone": "Dàn Thi Đấu"
+  },
+  {
+    "number": 40,
+    "status": "available",
+    "updatedAt": 1796495403773,
+    "zone": "Dàn Thi Đấu"
+  }
+]

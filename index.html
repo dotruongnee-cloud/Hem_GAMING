@@ -1,0 +1,1509 @@
+﻿<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090A0F">
+  <title>HEM GAMING — Chiến Game Cực Mượt, Giá Chuẩn Sinh Viên | Ngã Tư Hoàng Hoa Thám</title>
+  <meta name="description" content="Hem Gaming Ngã tư Hoàng Hoa Thám - Phòng máy lạnh 24/7 & phòng hút thuốc cấu hình cao i5-12400F, RTX 3050, giá chỉ 10.000đ/giờ. Combo sáng/đêm siêu hời, menu net cỏ ngon bổ rẻ.">
+  <link rel="icon" type="image/jpeg" href="./logohem.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            bgDark: '#090A0F',
+            bgCard: '#11141D',
+            neonCyan: '#00E5FF',
+            neonOrange: '#FF3D5A',
+            neonPurple: '#9B5CFF',
+            mutedSlate: '#A3ADBD',
+            borderSubtle: '#2A3040',
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 24px -4px rgba(0, 229, 255, 0.35)',
+            'orange-glow': '0 0 24px -4px rgba(255, 61, 90, 0.32)',
+            'deep': '0 25px 50px -12px rgba(0,0,0,0.55)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-bgDark text-slate-200 antialiased selection:bg-neonCyan/25 selection:text-neonCyan">
+
+  <!-- 🔴 LIVE DEAL TICKER -->
+  <div id="deal-ticker" class="deal-ticker relative z-50 overflow-hidden border-b border-neonOrange/30 bg-gradient-to-r from-[#1a0a00] via-[#1f0d00] to-[#1a0a00]">
+    <div class="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2 sm:px-6">
+      <!-- Live badge -->
+      <span class="flex shrink-0 items-center gap-1.5 rounded-md bg-red-600 px-2 py-0.5 text-[10px] font-black uppercase tracking-widest text-white shadow-orange-glow">
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-300 opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-red-200"></span>
+        </span>
+        LIVE
+      </span>
+      <!-- Continuous promotion ticker -->
+      <div class="deal-ticker__viewport relative min-w-0 flex-1 overflow-hidden">
+        <p class="sr-only">
+          Ưu đãi: Nạp 50.000đ tặng 1 nước ngọt trị giá 13.000đ; Combo Đêm và Combo Sáng đều tặng 1 nước ngọt trị giá 13.000đ; nạp 30.000đ tặng 1 nước lọc trị giá 5.000đ.
+        </p>
+        <div id="ticker-track" class="deal-ticker__track" aria-hidden="true">
+          <div class="deal-ticker__group">
+            <span class="deal-ticker__item">Nạp 50.000đ: tặng 1 nước ngọt trị giá 13.000đ</span>
+            <span class="deal-ticker__separator"></span>
+            <span class="deal-ticker__item">Combo Đêm &amp; Combo Sáng: đều tặng 1 nước ngọt 13.000đ</span>
+            <span class="deal-ticker__separator"></span>
+            <span class="deal-ticker__item">Nạp 30.000đ: tặng 1 nước lọc trị giá 5.000đ</span>
+            <span class="deal-ticker__separator"></span>
+          </div>
+          <div class="deal-ticker__group">
+            <span class="deal-ticker__item">Nạp 50.000đ: tặng 1 nước ngọt trị giá 13.000đ</span>
+            <span class="deal-ticker__separator"></span>
+            <span class="deal-ticker__item">Combo Đêm &amp; Combo Sáng: đều tặng 1 nước ngọt 13.000đ</span>
+            <span class="deal-ticker__separator"></span>
+            <span class="deal-ticker__item">Nạp 30.000đ: tặng 1 nước lọc trị giá 5.000đ</span>
+            <span class="deal-ticker__separator"></span>
+          </div>
+        </div>
+      </div>
+      <button id="ticker-toggle" type="button" aria-label="Tạm dừng chạy thông báo" aria-pressed="false" class="ml-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-neonOrange/80 transition hover:bg-white/5 hover:text-neonOrange">
+        <svg data-pause-icon class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM15 5h4v14h-4z"/></svg>
+        <svg data-play-icon class="hidden h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button id="ticker-close" type="button" aria-label="Đóng thông báo" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-neonOrange/60 transition hover:bg-white/5 hover:text-neonOrange">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <!-- Animated bottom glow line -->
+    <div class="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-neonOrange to-transparent opacity-60"></div>
+  </div>
+
+  <!-- 1. THANH ĐIỀU HƯỚNG (NAVBAR) -->
+  <header id="site-header" class="site-header sticky top-0 z-40 border-b border-slate-800/80 bg-[#090D16]/85 backdrop-blur-md">
+    <div class="header-inner mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+      <!-- Logo -->
+      <a href="#top" class="flex shrink-0 items-center" aria-label="HEM GAMING — Trang chủ">
+        <img src="./logohem.jpg" alt="" width="398" height="346" class="h-12 w-14 object-contain">
+      </a>
+
+      <!-- Navigation -->
+      <nav class="site-nav flex items-center gap-2" aria-label="Điều hướng chính">
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li>
+            <a href="#bang-gia" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Cấu hình &amp; giá
+            </a>
+          </li>
+          <li>
+            <a href="#khong-gian" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Phòng máy
+            </a>
+          </li>
+          <li>
+            <a href="#khuyen-mai" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Ưu đãi
+            </a>
+          </li>
+          <li>
+            <a href="#menu-do-an" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Menu
+            </a>
+          </li>
+          <li>
+            <a href="/lucky-box" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Gợi ý món
+            </a>
+          </li>
+          <li>
+            <a href="#cau-hoi" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              FAQ
+            </a>
+          </li>
+          <li>
+            <a href="/tuyen-dung" class="nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 transition hover:bg-slate-800/80 hover:text-neonCyan">
+              Tuyển dụng
+            </a>
+          </li>
+        </ul>
+
+        <!-- Nút CTA nổi bật -->
+        <button
+          type="button"
+          data-open-booking
+          class="booking-cta inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-neonOrange to-amber-500 px-3.5 py-2 text-xs font-extrabold uppercase tracking-wide text-slate-950 shadow-orange-glow transition hover:brightness-110 active:scale-[0.98] sm:px-4 sm:text-sm"
+        >
+          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z" />
+          </svg>
+          <span class="sm:hidden">Đặt máy</span>
+          <span class="hidden sm:inline">Đặt máy nhanh</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="menu-button inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/90 p-2 text-slate-200 transition hover:border-neonCyan hover:text-neonCyan"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-label="Mở menu điều hướng"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. HERO BANNER -->
+    <section class="hero-banner">
+      <div class="hero-frame">
+        <div class="hero-copy">
+          <div class="hero-location"><span aria-hidden="true"></span>Mở cửa 24/7 · Ngã tư Hoàng Hoa Thám</div>
+          <h1>Vào trận<br><span>đúng chất.</span></h1>
+          <p>Phòng máy chiến game xuyên đêm, dàn máy rõ cấu hình, giá chơi dễ chịu. Chọn chỗ ngồi, tụi mình giữ máy cho bạn.</p>
+          <div class="hero-actions">
+            <a
+              href="#bang-gia"
+              class="hero-primary"
+            >
+              Xem cấu hình &amp; giá
+            </a>
+            <button type="button" class="hero-secondary" data-open-booking>Đặt máy nhanh</button>
+          </div>
+          <div class="hero-facts" aria-label="Thông tin nhanh">
+            <div><strong>10.000đ</strong><span>mỗi giờ</span></div>
+            <div><strong>24/7</strong><span>luôn mở cửa</span></div>
+            <div><strong>RTX 3050</strong><span>dàn thi đấu</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img id="hero-promo-image" src="./posternap.png" alt="Poster ưu đãi nạp thẻ HEM Gaming: nạp 50.000đ tặng nước ngọt, nạp 30.000đ tặng nước lọc" fetchpriority="high">
+          <figcaption>
+            <span id="hero-promo-caption">Ưu đãi nạp thẻ</span>
+            <span>HEM Gaming · Ngã tư Hoàng Hoa Thám</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="slogan-strip" id="slogan-strip" role="img" aria-label="Khẩu hiệu HEM Gaming: Vào HEM bắt chất">
+      <div class="slogan-strip__viewport" aria-hidden="true">
+        <div class="slogan-strip__track" aria-hidden="true">
+          <img src="./scrollslogan.png" alt="" fetchpriority="low">
+          <img src="./scrollslogan.png" alt="" aria-hidden="true" fetchpriority="low">
+          <img src="./scrollslogan.png" alt="" aria-hidden="true" fetchpriority="low">
+          <img src="./scrollslogan.png" alt="" aria-hidden="true" fetchpriority="low">
+        </div>
+      </div>
+    </div>
+
+    <!-- DẢI GAME HOT CÀI SẴN (MODERN UI + TÌM KIẾM GAME) -->
+    <section id="kho-game" aria-label="Game hot cài sẵn" class="border-b border-slate-800/80 bg-[#0B1120] py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-6 flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Kho Game Cài Sẵn • Auto-Update</span>
+            <h2 class="mt-1.5 text-2xl font-black uppercase text-white sm:text-3xl">
+              Game Hot Sẵn Sàng Chiến Ngay
+            </h2>
+          </div>
+
+          <div class="flex w-full flex-col items-stretch gap-2.5 sm:w-auto sm:flex-row sm:items-center">
+            <div class="relative w-full sm:w-72">
+              <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path stroke-linecap="round" d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                id="game-search"
+                type="search"
+                placeholder="Tìm nhanh tựa game..."
+                aria-label="Tìm nhanh tựa game cài sẵn"
+                class="w-full rounded-xl border border-slate-700 bg-bgCard py-2.5 pl-10 pr-3.5 text-sm text-white placeholder:text-slate-400 focus:border-neonCyan focus:outline-none"
+              >
+            </div>
+            <span class="inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2.5 text-xs font-bold text-emerald-300">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              <span id="game-count">14</span> tựa game
+            </span>
+          </div>
+        </div>
+
+        <div id="game-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+          <!-- LMHT -->
+          <div data-game-card data-name="lmht liên minh huyền thoại league of legends moba" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-amber-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-400/15 text-amber-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 14.5L14.5 9.5M11 8.5l4.5 4.5" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">LMHT</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">MOBA • 5v5</div>
+            </div>
+          </div>
+
+          <!-- Valorant -->
+          <div data-game-card data-name="valorant fps tactical riot" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-rose-500/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-rose-500/15 text-rose-400 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.5L10.5 18H6.2L3 12.6V5.5zm18 0v7.1L17.8 18h-4.3L21 5.5z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Valorant</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">FPS • Tactical</div>
+            </div>
+          </div>
+
+          <!-- FC Online -->
+          <div data-game-card data-name="fc online fifa fo4 bóng đá esport" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-emerald-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-400/15 text-emerald-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7l3 2.2-1.1 3.5H10.1L9 9.2 12 7z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">FC Online</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Bóng đá • Esport</div>
+            </div>
+          </div>
+
+          <!-- CS2 -->
+          <div data-game-card data-name="cs2 counter strike 2 fps" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-neonOrange/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neonOrange/15 text-neonOrange transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <circle cx="12" cy="12" r="7" />
+                <path stroke-linecap="round" d="M12 2v4m0 12v4M2 12h4m12 0h4" />
+                <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">CS2</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">FPS • Competitive</div>
+            </div>
+          </div>
+
+          <!-- PUBG -->
+          <div data-game-card data-name="pubg battlegrounds battle royale" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-yellow-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-yellow-400/15 text-yellow-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13a7 7 0 0 1 14 0v3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h8" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">PUBG</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Battle Royale</div>
+            </div>
+          </div>
+
+          <!-- GTA V -->
+          <div data-game-card data-name="gta v gta 5 grand theft auto rp" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-green-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-400/15 text-green-400 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.8L12 3z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">GTA V</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Open World • RP</div>
+            </div>
+          </div>
+
+          <!-- The Isle -->
+          <div data-game-card data-name="the isle khủng long sinh tồn" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-neonCyan/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neonCyan/15 text-neonCyan transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 17c1.5-4.5 3.5-8 6-11m1 12c1.2-3.8 2.8-6.8 5-9.5M4 13c1.5-2.5 3-4.5 4.8-6.2" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">The Isle</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Sinh tồn • Dino</div>
+            </div>
+          </div>
+
+          <!-- Arknights: Endfield -->
+          <div data-game-card data-name="arknights endfield rpg sci-fi" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-yellow-300/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-yellow-300/15 text-yellow-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3L4 19h5l3-6 3 6h5L12 3z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Arknights: Endfield</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Sci-Fi • Action RPG</div>
+            </div>
+          </div>
+
+          <!-- Delta Force -->
+          <div data-game-card data-name="delta force fps chiến thuật" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-lime-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-lime-400/15 text-lime-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 16H4L12 3z" />
+                <circle cx="12" cy="14" r="2" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Delta Force</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">FPS • Chiến thuật</div>
+            </div>
+          </div>
+
+          <!-- Wuthering Waves -->
+          <div data-game-card data-name="wuthering waves wuwa open world rpg" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-sky-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-400/15 text-sky-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 14c2.5-3 4.5-3 7 0s4.5 3 7 0 2.5-1.5 4 0M3 9c2.5-3 4.5-3 7 0s4.5 3 7 0" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Wuthering Waves</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Open World • RPG</div>
+            </div>
+          </div>
+
+          <!-- Zenless Zone Zero -->
+          <div data-game-card data-name="zenless zone zero zzz hoyoverse" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-orange-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange-400/15 text-orange-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 6h14L5 18h14" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Zenless Zone Zero</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Action RPG • Urban</div>
+            </div>
+          </div>
+
+          <!-- Truy Kích -->
+          <div data-game-card data-name="truy kích truy kich fps" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-red-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-400/15 text-red-400 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="8" />
+                <path stroke-linecap="round" d="M12 4v3m0 10v3M4 12h3m10 0h3" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Truy Kích</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">FPS • Bắn súng</div>
+            </div>
+          </div>
+
+          <!-- Đột Kích -->
+          <div data-game-card data-name="đột kích dot kich crossfire cf fps" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-amber-500/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Đột Kích (CF)</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">FPS • Huyền thoại</div>
+            </div>
+          </div>
+
+          <!-- Naraka: Bladepoint -->
+          <div data-game-card data-name="naraka bladepoint kiếm hiệp battle royale" class="group flex items-center gap-3 rounded-2xl border border-slate-800 bg-bgCard/90 p-3.5 transition hover:-translate-y-0.5 hover:border-rose-400/60 hover:bg-slate-900 sm:p-4">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-rose-400/15 text-rose-300 transition group-hover:scale-105">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.5 4.5l5 5-10 10H4.5v-5l10-10z" />
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <div class="truncate text-sm font-extrabold text-white sm:text-base">Naraka</div>
+              <div class="truncate text-[11px] font-medium text-slate-400">Kiếm hiệp • Sinh tồn</div>
+            </div>
+          </div>
+        </div>
+
+        <p id="game-empty" class="mt-6 hidden text-center text-sm text-slate-400">
+          Không tìm thấy tựa game này trong danh sách — bạn có thể nhắn thu ngân hoặc gọi <strong class="text-neonCyan">0986 566 208</strong> để được cài thêm nhé!
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. BẢNG GIÁ & CẤU HÌNH MÁY -->
+    <section id="bang-gia" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 text-center">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Cấu hình &amp; Giá giờ chơi</span>
+          <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">
+            Bảng Giá &amp; Cấu Hình Máy
+          </h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">
+            Đồng giá chỉ <strong class="text-neonCyan">10.000đ/giờ</strong> — Có khu vực Phòng máy lạnh 24/7 và Phòng hút thuốc riêng biệt.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <!-- Card 1: Dàn Thường -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-bgCard p-6 transition hover:-translate-y-1 hover:border-neonCyan/60">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-bold uppercase tracking-wider text-slate-300">
+                  Phổ thông
+                </span>
+                <span class="text-xs font-semibold text-slate-400">Chiến mượt Esport</span>
+              </div>
+              <h3 class="mt-4 text-xl font-extrabold text-white">Dàn Thường</h3>
+              <div class="mt-2 flex items-baseline gap-1">
+                <span class="text-3xl font-black text-neonCyan">10.000đ</span>
+                <span class="text-sm font-medium text-slate-400">/ giờ</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm">
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">CPU</span>
+                  <span class="font-bold text-white">Core i5-12100F</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">RAM</span>
+                  <span class="font-bold text-white">16GB DDR4</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">VGA</span>
+                  <span class="font-bold text-neonCyan">GTX 1660 Super</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">Màn hình</span>
+                  <span class="font-bold text-white">Thông số Hz đang cập nhật</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-open-booking
+              data-rig="Dàn Thường (10.000đ/h - i5-12100F / GTX 1660 Super)"
+              class="mt-6 w-full rounded-xl border border-slate-700 bg-slate-800/80 py-3 text-sm font-bold text-white transition hover:border-neonCyan hover:bg-neonCyan hover:text-bgDark"
+            >
+              Đặt Dàn Thường
+            </button>
+          </article>
+
+          <!-- Card 2: Dàn VIP -->
+          <article class="group relative flex flex-col justify-between rounded-2xl border border-neonCyan/60 bg-gradient-to-b from-slate-900 to-bgCard p-6 shadow-cyan-glow transition hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-neonCyan/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-neonCyan">
+                  Được chọn nhiều
+                </span>
+                <span class="text-xs font-semibold text-cyan-300">Đa nhiệm mượt</span>
+              </div>
+              <h3 class="mt-4 text-xl font-extrabold text-white">Dàn VIP</h3>
+              <div class="mt-2 flex items-baseline gap-1">
+                <span class="text-3xl font-black text-neonCyan">10.000đ</span>
+                <span class="text-sm font-medium text-slate-400">/ giờ</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm">
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">CPU</span>
+                  <span class="font-bold text-white">Core i5-12400F</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">RAM</span>
+                  <span class="font-bold text-white">16GB DDR4</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">VGA</span>
+                  <span class="font-bold text-neonCyan">GTX 1660 Super</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">Màn hình</span>
+                  <span class="font-bold text-white">Thông số Hz đang cập nhật</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-open-booking
+              data-rig="Dàn VIP (10.000đ/h - i5-12400F / GTX 1660 Super)"
+              class="mt-6 w-full rounded-xl bg-neonCyan py-3 text-sm font-extrabold text-bgDark transition hover:bg-cyan-300"
+            >
+              Đặt Dàn VIP
+            </button>
+          </article>
+
+          <!-- Card 3: Dàn Thi Đấu -->
+          <article class="group relative flex flex-col justify-between rounded-2xl border border-neonOrange/60 bg-gradient-to-b from-slate-900 to-bgCard p-6 shadow-orange-glow transition hover:-translate-y-1">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg bg-neonOrange/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-neonOrange">
+                  Cấu hình cao
+                </span>
+                <span class="text-xs font-semibold text-amber-300">Max Setting / AAA</span>
+              </div>
+              <h3 class="mt-4 text-xl font-extrabold text-white">Dàn Thi Đấu</h3>
+              <div class="mt-2 flex items-baseline gap-1">
+                <span class="text-3xl font-black text-neonOrange">10.000đ</span>
+                <span class="text-sm font-medium text-slate-400">/ giờ</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 border-t border-slate-800 pt-5 text-sm">
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">CPU</span>
+                  <span class="font-bold text-white">Core i5-12400F</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">RAM</span>
+                  <span class="font-bold text-white">16GB DDR4</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">VGA</span>
+                  <span class="font-bold text-neonOrange">RTX 3050</span>
+                </li>
+                <li class="flex items-center justify-between gap-2">
+                  <span class="text-slate-400">Màn hình</span>
+                  <span class="font-bold text-white">Thông số Hz đang cập nhật</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-open-booking
+              data-rig="Dàn Thi Đấu (10.000đ/h - i5-12400F / RTX 3050)"
+              class="mt-6 w-full rounded-xl bg-neonOrange py-3 text-sm font-extrabold text-slate-950 transition hover:brightness-110"
+            >
+              Đặt Dàn Thi Đấu
+            </button>
+          </article>
+        </div>
+
+        <details class="rig-comparison">
+          <summary>So sánh nhanh cấu hình 3 dàn</summary>
+          <div class="rig-comparison__content">
+            <p class="rig-comparison__note">Cả ba dàn đều 10.000đ/giờ và có RAM 16GB DDR4.</p>
+            <table class="rig-comparison__table">
+              <caption class="sr-only">So sánh cấu hình và giá của ba dàn máy tại HEM Gaming</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Dàn máy</th>
+                  <th scope="col">CPU</th>
+                  <th scope="col">VGA</th>
+                  <th scope="col">RAM</th>
+                  <th scope="col">Màn hình</th>
+                  <th scope="col">Giá/giờ</th>
+                  <th scope="col"><span class="sr-only">Đặt máy</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Dàn máy" class="rig-comparison__machine">Dàn Thường</td>
+                  <td data-label="CPU">Core i5-12100F</td>
+                  <td data-label="VGA">GTX 1660 Super</td>
+                  <td data-label="RAM">16GB DDR4</td>
+                  <td data-label="Màn hình">Thông số Hz đang cập nhật</td>
+                  <td data-label="Giá/giờ">10.000đ</td>
+                  <td data-label="Đặt máy">
+                    <button type="button" data-open-booking data-rig="Dàn Thường (10.000đ/h - i5-12100F / GTX 1660 Super)" class="rig-comparison__book">Chọn dàn</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Dàn máy" class="rig-comparison__machine">Dàn VIP</td>
+                  <td data-label="CPU">Core i5-12400F</td>
+                  <td data-label="VGA">GTX 1660 Super</td>
+                  <td data-label="RAM">16GB DDR4</td>
+                  <td data-label="Màn hình">Thông số Hz đang cập nhật</td>
+                  <td data-label="Giá/giờ">10.000đ</td>
+                  <td data-label="Đặt máy">
+                    <button type="button" data-open-booking data-rig="Dàn VIP (10.000đ/h - i5-12400F / GTX 1660 Super)" class="rig-comparison__book">Chọn dàn</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Dàn máy" class="rig-comparison__machine">Dàn Thi Đấu</td>
+                  <td data-label="CPU">Core i5-12400F</td>
+                  <td data-label="VGA">RTX 3050</td>
+                  <td data-label="RAM">16GB DDR4</td>
+                  <td data-label="Màn hình">Thông số Hz đang cập nhật</td>
+                  <td data-label="Giá/giờ">10.000đ</td>
+                  <td data-label="Đặt máy">
+                    <button type="button" data-open-booking data-rig="Dàn Thi Đấu (10.000đ/h - i5-12400F / RTX 3050)" class="rig-comparison__book">Chọn dàn</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <section class="room-map" aria-labelledby="room-map-title">
+          <div class="room-map__header">
+            <div>
+              <span class="room-map__eyebrow">Trạng thái đồng bộ trực tiếp</span>
+              <h3 id="room-map-title">Sơ đồ mặt bằng Hẻm Gaming</h3>
+            </div>
+            <div class="room-map__legend" aria-label="Chú thích trạng thái máy">
+              <span><i class="legend-dot legend-dot--available"></i>Sẵn sàng</span>
+              <span><i class="legend-dot legend-dot--occupied"></i>Đang dùng</span>
+              <span><i class="legend-dot legend-dot--reserved"></i>Đặt trước</span>
+              <span><i class="legend-dot legend-dot--maintenance"></i>Bảo trì</span>
+              <span><i class="legend-dot legend-dot--selected"></i>Đang chọn</span>
+            </div>
+          </div>
+
+          <div class="room-map__toolbar">
+            <div class="room-map__filters" role="group" aria-label="Lọc máy theo khu vực và trạng thái">
+              <button type="button" data-map-filter="all" aria-pressed="true">Tất cả</button>
+              <button type="button" data-map-filter="regular" aria-pressed="false">Dàn Thường</button>
+              <button type="button" data-map-filter="vip" aria-pressed="false">Dàn VIP</button>
+              <button type="button" data-map-filter="competition" aria-pressed="false">Dàn Thi Đấu</button>
+              <button type="button" data-map-filter="available" aria-pressed="false">Máy còn trống</button>
+            </div>
+            <div class="room-map__counts" aria-label="Tổng hợp trạng thái máy" aria-live="polite">
+              <span>Tổng <strong id="pc-count-total">40</strong></span>
+              <span class="count-available">Trống <strong id="pc-count-available">0</strong></span>
+              <span class="count-occupied">Đang dùng <strong id="pc-count-occupied">0</strong></span>
+              <span class="count-reserved">Đặt trước <strong id="pc-count-reserved">0</strong></span>
+              <span class="count-maintenance">Bảo trì <strong id="pc-count-maintenance">0</strong></span>
+            </div>
+          </div>
+
+          <div class="room-map__zoom" role="group" aria-label="Điều khiển sơ đồ">
+            <button type="button" data-map-zoom="in" aria-label="Phóng to sơ đồ" title="Phóng to">+</button>
+            <button type="button" data-map-zoom="out" aria-label="Thu nhỏ sơ đồ" title="Thu nhỏ">−</button>
+            <button type="button" data-map-zoom="reset" aria-label="Đặt lại sơ đồ" title="Đặt lại">Toàn cảnh</button>
+          </div>
+
+          <div id="room-map-viewport" class="room-map__viewport" aria-label="Sơ đồ tương tác, kéo để di chuyển">
+            <svg id="room-map-svg" class="room-map__svg" viewBox="0 0 1280 700" role="group" aria-label="Mặt bằng 40 máy Hẻm Gaming">
+              <defs>
+                <pattern id="floor-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                  <path d="M32 0H0V32" fill="none" stroke="#17304a" stroke-width="1" opacity=".55"/>
+                </pattern>
+              </defs>
+              <rect class="floor-plan" x="20" y="20" width="1240" height="660" rx="8"/>
+              <rect class="floor-grid" x="21" y="21" width="1238" height="658" rx="7" fill="url(#floor-grid)"/>
+
+              <rect class="zone-surface zone-surface--regular" x="48" y="400" width="520" height="268" rx="4"/>
+              <rect class="zone-surface zone-surface--vip" x="48" y="78" width="520" height="312" rx="4"/>
+              <rect class="zone-surface zone-surface--vip" x="590" y="78" width="620" height="342" rx="4"/>
+              <rect class="zone-surface zone-surface--competition" x="590" y="430" width="620" height="238" rx="4"/>
+              <rect class="zone-surface zone-surface--wc" x="1192" y="140" width="56" height="278" rx="4"/>
+
+              <path class="floor-wall" d="M580 80V674M590 430H1180M1180 80V420"/>
+              <path class="entrance-gap" d="M20 296V370"/>
+              <path class="floor-wall floor-wall--entrance" d="M20 296H48M20 370H48"/>
+              <path class="entrance-arrow" d="M31 321h20m-9-9 9 9-9 9M31 343h20m-9-9 9 9-9 9"/>
+              <text class="floor-label floor-label--entrance" x="29" y="378">LỐI VÀO</text>
+
+              <text class="zone-label zone-label--regular" x="318" y="397" text-anchor="middle">KHU THƯỜNG</text>
+              <text class="zone-label zone-label--vip" x="878" y="389" text-anchor="middle">KHU VIP</text>
+              <text class="zone-label zone-label--competition" x="884" y="483" text-anchor="middle">KHU THI ĐẤU</text>
+              <rect class="floor-fixed" x="388" y="108" width="166" height="78" rx="5"/>
+              <path class="cashier-mark" d="M451 132h30v20h-30zm-6 26h42m-21-6v6m-12-27v-8h24v8"/>
+              <text class="floor-label" x="471" y="176" text-anchor="middle">THU NGÂN</text>
+              <text class="floor-label" x="1220" y="289" text-anchor="middle">WC</text>
+              <text class="floor-sub-label" x="1220" y="307" text-anchor="middle">NHÀ VỆ SINH</text>
+
+              <g id="room-map-seats" aria-label="40 máy tính"></g>
+            </svg>
+          </div>
+
+          <section id="room-machine-detail" class="room-map__detail" aria-live="polite" aria-label="Chi tiết máy" hidden>
+            <div>
+              <span class="room-map__detail-label">Máy đang xem</span>
+              <h4 id="room-detail-number">Máy 01</h4>
+            </div>
+            <dl>
+              <div><dt>Khu vực</dt><dd id="room-detail-zone">Dàn Thường</dd></div>
+              <div><dt>Trạng thái</dt><dd id="room-detail-status">Đang tải</dd></div>
+              <div><dt>Giá giờ</dt><dd id="room-detail-price">10.000đ/giờ</dd></div>
+            </dl>
+            <p id="room-detail-note">Chọn máy còn trống để bắt đầu yêu cầu đặt chỗ.</p>
+            <button id="room-detail-action" type="button">Chọn máy này</button>
+          </section>
+
+          <div class="room-map__selection" aria-live="polite">
+            <span id="room-selection">Đang tải trạng thái máy…</span>
+            <button id="room-book-button" type="button" disabled>Tiếp tục đặt máy</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 4. KHU VỰC KHUYẾN MÃI HOT -->
+    <section id="khuyen-mai" class="border-y border-slate-800/80 bg-bgCard/50 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 text-center">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-neonOrange">Ưu đãi cực hời</span>
+          <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">
+            Khuyến Mãi Hot Tại Quán
+          </h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">
+            Nạp tài khoản hoặc chọn Combo Sáng / Đêm để nhận nước uống miễn phí.
+          </p>
+        </div>
+
+        <div id="combo-clock" class="combo-clock" data-state="upcoming">
+          <div class="combo-clock__main">
+            <p id="combo-clock-state" class="combo-clock__state">Đang cập nhật khung giờ...</p>
+            <h3 id="combo-clock-title" class="combo-clock__title">Combo Sáng / Combo Đêm</h3>
+            <p id="combo-clock-detail" class="combo-clock__detail">Combo Sáng 08:00–12:00 · Combo Đêm 23:00–07:00</p>
+          </div>
+          <div class="combo-clock__countdown">
+            <span id="combo-clock-label" class="combo-clock__label">Bắt đầu sau</span>
+            <time id="combo-clock-time" class="combo-clock__time" role="timer" aria-label="Thời gian đến khung combo tiếp theo">--:--:--</time>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <!-- Promo 1: Nạp 50k -->
+          <div class="relative overflow-hidden rounded-2xl border border-neonCyan/40 bg-bgCard p-6 transition hover:border-neonCyan">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block rounded-md bg-neonCyan/15 px-2.5 py-1 text-xs font-extrabold uppercase text-neonCyan">
+                  Nạp giờ chơi
+                </span>
+                <h3 class="mt-3 text-xl font-black text-white">
+                  Nạp 50.000đ <span class="text-neonCyan">Tặng 1 Nước Ngọt</span>
+                </h3>
+                <p class="mt-2 text-sm text-slate-300">
+                  Tặng ngay <strong class="text-white">1 chai nước ngọt bất kỳ trị giá 13.000đ</strong> khi nạp tối thiểu 50k vào tài khoản hội viên.
+                </p>
+              </div>
+              <div class="shrink-0 rounded-xl bg-neonCyan/10 px-3 py-2 text-center">
+                <div class="text-xs text-slate-400">Quà tặng</div>
+                <div class="text-lg font-black text-neonCyan">+13K</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Promo 2: Nạp 30k -->
+          <div class="relative overflow-hidden rounded-2xl border border-slate-700 bg-bgCard p-6 transition hover:border-neonCyan/60">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block rounded-md bg-slate-800 px-2.5 py-1 text-xs font-extrabold uppercase text-slate-300">
+                  Nạp nhẹ giải khát
+                </span>
+                <h3 class="mt-3 text-xl font-black text-white">
+                  Nạp 30.000đ <span class="text-neonCyan">Tặng 1 Nước Lọc</span>
+                </h3>
+                <p class="mt-2 text-sm text-slate-300">
+                  Nạp nhanh 30k nhận ngay <strong class="text-white">1 chai nước lọc trị giá 5.000đ</strong> mát lạnh chiến game không lo khát.
+                </p>
+              </div>
+              <div class="shrink-0 rounded-xl bg-slate-800 px-3 py-2 text-center">
+                <div class="text-xs text-slate-400">Quà tặng</div>
+                <div class="text-lg font-black text-neonCyan">+5K</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Promo 3: Combo Chơi Đêm -->
+          <div class="relative overflow-hidden rounded-2xl border border-neonOrange/50 bg-gradient-to-br from-bgCard to-orange-950/20 p-6 transition hover:border-neonOrange">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block rounded-md bg-neonOrange/20 px-2.5 py-1 text-xs font-extrabold uppercase text-neonOrange">
+                  23h00 – 07h00 sáng
+                </span>
+                <h3 class="mt-3 text-xl font-black text-white">
+                  Combo Chơi Đêm Chỉ <span class="text-neonOrange">50.000đ</span>
+                </h3>
+                <p class="mt-2 text-sm text-slate-300">
+                  Cày rank xuyên đêm 8 tiếng liên tục — <strong class="text-white">Tặng 1 nước ngọt 13.000đ bất kỳ</strong>.
+                </p>
+              </div>
+              <div class="shrink-0 rounded-xl bg-neonOrange/15 px-3 py-2 text-center">
+                <div class="text-xs text-slate-400">Trọn gói</div>
+                <div class="text-lg font-black text-neonOrange">50K</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Promo 4: Combo Chơi Sáng -->
+          <div class="relative overflow-hidden rounded-2xl border border-amber-500/40 bg-gradient-to-br from-bgCard to-cyan-950/20 p-6 transition hover:border-amber-400">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block rounded-md bg-amber-500/20 px-2.5 py-1 text-xs font-extrabold uppercase text-amber-300">
+                  08h00 – 12h00 sáng
+                </span>
+                <h3 class="mt-3 text-xl font-black text-white">
+                  Combo Chơi Sáng Chỉ <span class="text-amber-300">30.000đ</span>
+                </h3>
+                <p class="mt-2 text-sm text-slate-300">
+                  Tặng <strong class="text-white">1 nước ngọt 13k bất kỳ</strong>. Đổi sang <strong class="text-neonOrange">Bò Húc (17k)</strong> hoặc <strong class="text-neonCyan">Trà Tắc (15k)</strong> chỉ bù thêm <strong class="text-white">5.000đ</strong>.
+                </p>
+              </div>
+              <div class="shrink-0 rounded-xl bg-amber-500/15 px-3 py-2 text-center">
+                <div class="text-xs text-slate-400">Trọn gói</div>
+                <div class="text-lg font-black text-amber-300">30K</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THỰC ĐƠN ĐỒ ĂN & THỨC UỐNG (MENU NET CỎ) -->
+    <section id="menu-do-an" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 flex flex-col items-center justify-between gap-4 sm:flex-row sm:items-end">
+          <div class="text-center sm:text-left">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Nạp năng lượng tại bàn</span>
+            <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">
+              Thực Đơn Net Cỏ
+            </h2>
+            <p class="mt-1 text-sm text-slate-400">
+              Nóng hổi, làm nhanh, giá sinh viên — Bấm vào món để nhẩm nhanh tổng tiền.
+            </p>
+            <a
+              href="/lucky-box"
+              class="mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl border border-neonPurple/50 bg-neonPurple/10 px-4 py-2 text-sm font-bold text-white transition hover:border-neonPurple hover:bg-neonPurple/20 hover:shadow-[0_0_22px_rgba(155,92,255,0.2)]"
+            >
+              <span aria-hidden="true">🎲</span>
+              Chưa biết gọi món gì? Mở HẺM Lucky Box
+            </a>
+          </div>
+
+          <!-- Mini Bill Counter -->
+          <div class="flex items-center gap-3 rounded-xl border border-slate-800 bg-bgCard px-4 py-2.5 text-sm">
+            <span class="text-slate-400">Tạm tính (<span id="bill-count" class="font-bold text-white">0</span> món):</span>
+            <span id="bill-total" class="text-base font-black text-neonOrange">0đ</span>
+            <button
+              id="bill-reset"
+              type="button"
+              class="hidden rounded-lg bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-300 transition hover:bg-slate-700 hover:text-white"
+            >
+              Xóa
+            </button>
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+          <!-- Cột 1: Mì Tôm -->
+          <div class="rounded-2xl border border-slate-800 bg-bgCard p-6">
+            <h3 class="flex items-center gap-2 border-b border-slate-800 pb-3 text-lg font-extrabold text-neonCyan">
+              <span>🍜</span> Mì Tôm Nóng Hổi
+            </h3>
+            <ul class="mt-4 divide-y divide-slate-800/70">
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Mì tôm nước trứng</div>
+                  <div class="text-xs text-slate-400">Nước dùng đậm đà, trứng gà</div>
+                </div>
+                <button type="button" data-menu-item data-price="15000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonCyan transition hover:border-neonCyan hover:bg-neonCyan/10">
+                  15.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Mì tôm nước xúc xích</div>
+                  <div class="text-xs text-slate-400">Kèm xúc xích thơm ngon</div>
+                </div>
+                <button type="button" data-menu-item data-price="20000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonCyan transition hover:border-neonCyan hover:bg-neonCyan/10">
+                  20.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Mì tôm trộn trứng</div>
+                  <div class="text-xs text-slate-400">Sốt trộn vừa vị + trứng ốp la</div>
+                </div>
+                <button type="button" data-menu-item data-price="20000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonCyan transition hover:border-neonCyan hover:bg-neonCyan/10">
+                  20.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Mì tôm trộn xúc xích</div>
+                  <div class="text-xs text-slate-400">Best-seller cày game</div>
+                </div>
+                <button type="button" data-menu-item data-price="25000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonCyan transition hover:border-neonCyan hover:bg-neonCyan/10">
+                  25.000đ
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 2: Đồ Chiên & Topping -->
+          <div class="rounded-2xl border border-slate-800 bg-bgCard p-6">
+            <h3 class="flex items-center gap-2 border-b border-slate-800 pb-3 text-lg font-extrabold text-neonOrange">
+              <span>🍢</span> Đồ Chiên &amp; Topping Thêm
+            </h3>
+            <ul class="mt-4 divide-y divide-slate-800/70">
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Viên chiên (phần 5 cây)</div>
+                  <div class="text-xs text-slate-400">Chiên giòn kèm tương ớt</div>
+                </div>
+                <button type="button" data-menu-item data-price="30000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonOrange transition hover:border-neonOrange hover:bg-neonOrange/10">
+                  30.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Xúc xích chiên (phần 2 cây)</div>
+                  <div class="text-xs text-slate-400">Ăn vặt siêu cuốn</div>
+                </div>
+                <button type="button" data-menu-item data-price="20000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonOrange transition hover:border-neonOrange hover:bg-neonOrange/10">
+                  20.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Topping thêm mì / trứng / xúc xích</div>
+                  <div class="text-xs text-slate-400">Gọi thêm vào tô mì</div>
+                </div>
+                <button type="button" data-menu-item data-price="5000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonOrange transition hover:border-neonOrange hover:bg-neonOrange/10">
+                  5.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">1 viên chiên gọi thêm</div>
+                  <div class="text-xs text-slate-400">Thêm lẻ từng cây</div>
+                </div>
+                <button type="button" data-menu-item data-price="5000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-neonOrange transition hover:border-neonOrange hover:bg-neonOrange/10">
+                  5.000đ
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 3: Thức Uống -->
+          <div class="rounded-2xl border border-slate-800 bg-bgCard p-6">
+            <h3 class="flex items-center gap-2 border-b border-slate-800 pb-3 text-lg font-extrabold text-sky-400">
+              <span>🥤</span> Thức Uống Giải Khát
+            </h3>
+            <ul class="mt-4 divide-y divide-slate-800/70">
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Nước lọc ướp lạnh</div>
+                  <div class="text-xs text-slate-400">Tặng kèm khi nạp 30k</div>
+                </div>
+                <button type="button" data-menu-item data-price="5000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-sky-400 transition hover:border-sky-400 hover:bg-sky-400/10">
+                  5.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Nước ngọt các loại</div>
+                  <div class="text-xs text-slate-400">Sting, Coca, Pepsi, 7Up...</div>
+                </div>
+                <button type="button" data-menu-item data-price="13000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-sky-400 transition hover:border-sky-400 hover:bg-sky-400/10">
+                  13.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Trà tắc mát lạnh</div>
+                  <div class="text-xs text-slate-400">Pha tươi giải nhiệt</div>
+                </div>
+                <button type="button" data-menu-item data-price="15000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-sky-400 transition hover:border-sky-400 hover:bg-sky-400/10">
+                  15.000đ
+                </button>
+              </li>
+              <li class="flex items-center justify-between py-3">
+                <div>
+                  <div class="font-semibold text-white">Bò Húc (Redbull)</div>
+                  <div class="text-xs text-slate-400">Tăng lực tỉnh táo leo rank</div>
+                </div>
+                <button type="button" data-menu-item data-price="17000" class="rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-sm font-bold text-sky-400 transition hover:border-sky-400 hover:bg-sky-400/10">
+                  17.000đ
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIỆN ÍCH & HÌNH ẢNH THỰC TẾ TẠI QUÁN -->
+    <section id="khong-gian" class="border-t border-slate-800/80 bg-bgCard/40 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <!-- Tiện ích tại quán -->
+        <div class="mb-14">
+          <div class="mb-8 text-center">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Dịch vụ đi kèm</span>
+            <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">
+              Tiện Ích Tại Hem Gaming
+            </h2>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="flex items-start gap-3.5 rounded-2xl border border-slate-800 bg-bgCard p-5">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neonCyan/15 text-neonCyan">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="2.5" />
+                  <path stroke-linecap="round" d="M2 10h20M6 15h4" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="font-extrabold text-white">Ngân hàng &amp; Tiền mặt</h3>
+                <p class="mt-1 text-sm text-slate-400">Hỗ trợ thanh toán chuyển khoản ngân hàng (QR nhanh) và tiền mặt linh hoạt.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5 rounded-2xl border border-slate-800 bg-bgCard p-5">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neonOrange/15 text-neonOrange">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="7" y="2" width="10" height="20" rx="2" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12.5 8l-2.5 4h4l-2.5 4" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="font-extrabold text-white">Sạc điện thoại tại quầy</h3>
+                <p class="mt-1 text-sm text-slate-400">Hỗ trợ sạc điện thoại miễn phí, an toàn ngay tại quầy thu ngân.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5 rounded-2xl border border-slate-800 bg-bgCard p-5 sm:col-span-2 lg:col-span-1">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-6-6l6-3 6 3M5 8l7 4 7-4" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="font-extrabold text-white">2 Khu vực riêng biệt</h3>
+                <p class="mt-1 text-sm text-slate-400">Phòng máy lạnh 24/7 mát mẻ và khu vực ngoài hút thuốc thoải mái.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hình ảnh thực tế -->
+        <div>
+          <div class="mb-8 text-center">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-neonOrange">Góc nhìn thực tế</span>
+            <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">
+              Không Gian Quán
+            </h2>
+            <p class="mx-auto mt-2 max-w-xl text-xs italic text-slate-400 sm:text-sm">
+              * Lưu ý: Ảnh được chụp từ vài năm trước nên hiện trạng thực tế tại quán có thể khác đôi chút.
+            </p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <figure class="overflow-hidden rounded-2xl border border-slate-800 bg-bgCard">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+                <img
+                  src="./matienhem.jpg"
+                  alt="Mặt tiền quán Hem Gaming"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                >
+              </div>
+              <figcaption class="p-4">
+                <div class="font-extrabold text-white">Mặt tiền Hem Gaming</div>
+                <div class="mt-0.5 text-xs text-slate-400">Bảng hiệu dễ nhận diện, thuận tiện gửi xe</div>
+              </figcaption>
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl border border-slate-800 bg-bgCard">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+                <img
+                  src="./trongmaylanh.jpg"
+                  alt="Không gian bên trong phòng máy lạnh Hem Gaming"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                >
+              </div>
+              <figcaption class="p-4">
+                <div class="font-extrabold text-neonCyan">Phòng máy lạnh 24/7</div>
+                <div class="mt-0.5 text-xs text-slate-400">Mát mẻ, không khói thuốc, tập trung leo rank</div>
+              </figcaption>
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl border border-slate-800 bg-bgCard">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+                <img
+                  src="./ngoaihuthuoc.jpg"
+                  alt="Khu vực ngoài hút thuốc tại Hem Gaming"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                >
+              </div>
+              <figcaption class="p-4">
+                <div class="font-extrabold text-neonOrange">Khu vực ngoài hút thuốc</div>
+                <div class="mt-0.5 text-xs text-slate-400">Không máy lạnh, thoáng đãng cho anh em</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cau-hoi" class="faq-section border-t border-slate-800/80 py-16 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="mb-8 text-center sm:mb-10">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Cần biết trước khi tới</span>
+          <h2 class="mt-2 text-2xl font-black uppercase text-white sm:text-4xl">Câu hỏi thường gặp</h2>
+          <p class="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-400 sm:text-base">
+            Thông tin nhanh về giá chơi, phòng máy và cách đặt chỗ tại Hem Gaming.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item">
+            <summary>Quán mở cửa vào những giờ nào?</summary>
+            <div class="faq-answer">
+              <p>Hem Gaming mở cửa 24/7, cả tuần và ngày lễ.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Giá chơi mỗi giờ là bao nhiêu?</summary>
+            <div class="faq-answer">
+              <p>Cả Dàn Thường, Dàn VIP và Dàn Thi Đấu đều có giá 10.000đ/giờ. Xem cấu hình từng dàn tại <a href="#bang-gia">bảng giá</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Combo Sáng và Combo Đêm có gì?</summary>
+            <div class="faq-answer">
+              <p>Combo Sáng từ 08h–12h giá 30.000đ; Combo Đêm từ 23h–07h giá 50.000đ. Cả hai combo đều tặng 1 nước ngọt trị giá 13.000đ.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quán có những khu vực phòng nào?</summary>
+            <div class="faq-answer">
+              <p>Có phòng máy lạnh hoạt động 24/7 và khu vực ngoài dành cho khách hút thuốc (không có máy lạnh).</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quán nhận thanh toán bằng cách nào?</summary>
+            <div class="faq-answer">
+              <p>Bạn có thể thanh toán bằng tiền mặt hoặc chuyển khoản ngân hàng qua QR.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Làm sao để đặt máy trước?</summary>
+            <div class="faq-answer">
+              <p>Chọn “Đặt máy nhanh” để gửi yêu cầu qua Zalo, hoặc gọi <a href="tel:0986566208">0986 566 208</a>. Nhân viên sẽ xác nhận chỗ trống với bạn.</p>
+              <button type="button" class="faq-booking-link" data-open-booking>Đặt máy nhanh</button>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Hem Gaming nằm ở đâu?</summary>
+            <div class="faq-answer">
+              <p>Quán nằm tại ngã tư Hoàng Hoa Thám. <a href="#lan-dau">Xem hướng dẫn lần đầu tới quán</a> hoặc <a href="https://www.google.com/maps/place/H%E1%BA%BBm+Gaming/@13.6839168,108.085248,6482m/data=!3m1!1e3!4m6!3m5!1s0x316e8132c8a77e75:0x3e22941943d9822!8m2!3d13.6891793!4d108.0857264!16s%2Fg%2F11l1y2s887?hl=vi&amp;entry=ttu" target="_blank" rel="noopener noreferrer">mở địa chỉ trên Google Maps</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="lan-dau" class="arrival-guide border-t border-slate-800/80 py-14 sm:py-16" aria-labelledby="arrival-guide-title">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="arrival-guide__panel">
+          <div class="arrival-guide__intro">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-neonCyan">Chào mừng game thủ mới</span>
+            <h2 id="arrival-guide-title">Lần đầu tới HEM?</h2>
+            <p>Vài thông tin nhanh để bạn tìm quán và chọn khu vực chơi dễ hơn.</p>
+          </div>
+
+          <ol class="arrival-guide__steps">
+            <li>
+              <span class="arrival-guide__step-number" aria-hidden="true">1</span>
+              <div>
+                <h3>Mở chỉ đường</h3>
+                <p>Điểm đến là HEM Gaming tại ngã tư Hoàng Hoa Thám.</p>
+              </div>
+            </li>
+            <li>
+              <span class="arrival-guide__step-number" aria-hidden="true">2</span>
+              <div>
+                <h3>Tìm bảng hiệu HEM</h3>
+                <p>Bảng hiệu nằm ở mặt tiền quán, thuận tiện để nhận ra khi tới nơi.</p>
+              </div>
+            </li>
+            <li>
+              <span class="arrival-guide__step-number" aria-hidden="true">3</span>
+              <div>
+                <h3>Chọn khu vực chơi</h3>
+                <p>Có phòng máy lạnh 24/7 và khu vực ngoài hút thuốc; nhân viên tại quầy có thể hỗ trợ bạn.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="arrival-guide__actions">
+            <a
+              href="https://www.google.com/maps/place/H%E1%BA%BBm+Gaming/@13.6839168,108.085248,6482m/data=!3m1!1e3!4m6!3m5!1s0x316e8132c8a77e75:0x3e22941943d9822!8m2!3d13.6891793!4d108.0857264!16s%2Fg%2F11l1y2s887?hl=vi&amp;entry=ttu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="arrival-guide__directions"
+            >
+              Mở chỉ đường Google Maps <span aria-hidden="true">↗</span>
+            </a>
+            <p>Cần hỏi chỗ gửi xe hoặc xác nhận đường đi? <a href="tel:0986566208">Gọi HEM: 0986 566 208</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER & LIÊN HỆ -->
+  <footer id="dia-chi" class="border-t border-slate-800 bg-[#060911] pb-24 pt-14 sm:py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <!-- Thông tin liên hệ -->
+        <div class="lg:col-span-5">
+          <a href="#top" class="inline-flex items-center gap-2 text-2xl font-black tracking-tight text-white">
+            HEM <span class="text-neonCyan">GAMING</span>
+          </a>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">
+            Phòng net bình dân, thân thiện, máy mượt chuẩn sinh viên. Có phòng máy lạnh 24/7 và phòng hút thuốc riêng biệt.
+          </p>
+
+          <dl class="mt-6 space-y-4 text-sm">
+            <div class="flex items-start gap-3">
+              <dt class="mt-0.5 shrink-0 text-neonCyan" aria-label="Địa chỉ">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.686-7-11a7 7 0 1 1 14 0c0 5.314-7 11-7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </dt>
+              <dd>
+                <div class="font-bold text-white">Ngã tư Hoàng Hoa Thám</div>
+                <a
+                  href="https://www.google.com/maps/place/H%E1%BA%BBm+Gaming/@13.6839168,108.085248,6482m/data=!3m1!1e3!4m6!3m5!1s0x316e8132c8a77e75:0x3e22941943d9822!8m2!3d13.6891793!4d108.0857264!16s%2Fg%2F11l1y2s887?hl=vi&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-xs font-semibold text-neonCyan hover:underline"
+                >
+                  Mở trên Google Maps &rarr;
+                </a>
+              </dd>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <dt class="mt-0.5 shrink-0 text-emerald-400" aria-label="Giờ mở cửa">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2" />
+                </svg>
+              </dt>
+              <dd>
+                <div class="font-bold text-white">Mở cửa 24/7 (Cả tuần &amp; Lễ)</div>
+                <div class="text-xs text-slate-400">Hỗ trợ Combo Sáng (08h-12h) &amp; Combo Đêm (23h-07h)</div>
+              </dd>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <dt class="mt-0.5 shrink-0 text-neonOrange" aria-label="Số điện thoại và Zalo">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z" />
+                </svg>
+              </dt>
+              <dd class="flex flex-wrap items-center gap-2">
+                <a href="tel:0986566208" class="text-base font-extrabold text-neonOrange hover:underline">
+                  0986 566 208
+                </a>
+                <button
+                  type="button"
+                  id="copy-phone-btn"
+                  class="rounded-md border border-slate-700 bg-slate-800 px-2 py-0.5 text-xs font-semibold text-slate-300 transition hover:border-neonCyan hover:text-neonCyan"
+                >
+                  Sao chép SĐT
+                </button>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Khung nhúng bản đồ Google Maps -->
+        <div class="lg:col-span-7">
+          <div class="overflow-hidden rounded-2xl border border-slate-800 bg-bgCard shadow-lg">
+            <div class="flex items-center justify-between border-b border-slate-800 px-4 py-2.5 text-xs">
+              <span class="font-bold text-slate-300">Bản đồ đến Hem Gaming — Ngã tư Hoàng Hoa Thám</span>
+              <a
+                href="https://www.google.com/maps/place/H%E1%BA%BBm+Gaming/@13.6839168,108.085248,6482m/data=!3m1!1e3!4m6!3m5!1s0x316e8132c8a77e75:0x3e22941943d9822!8m2!3d13.6891793!4d108.0857264!16s%2Fg%2F11l1y2s887?hl=vi&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-neonCyan hover:underline"
+              >
+                Xem bản đồ lớn
+              </a>
+            </div>
+            <iframe
+              title="Bản đồ Hem Gaming Ngã tư Hoàng Hoa Thám"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28226.272217074624!2d108.085248!3d13.683916799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x316e8132c8a77e75%3A0x3e22941943d9822!2zSOG6u20gR2FtaW5n!5e1!3m2!1svi!2s!4v1795708442176!5m2!1svi!2s"
+              class="h-64 w-full border-0 grayscale-[20%] contrast-[1.05] invert-[90%] hue-rotate-180 sm:h-72"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+            <div class="google-review-prompt">
+              <div>
+                <p class="google-review-prompt__title">Đã ghé HEM Gaming?</p>
+                <p class="google-review-prompt__copy">Chia sẻ trải nghiệm thật của bạn trên Google Maps.</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/H%E1%BA%BBm+Gaming/@13.6839168,108.085248,6482m/data=!3m1!1e3!4m6!3m5!1s0x316e8132c8a77e75:0x3e22941943d9822!8m2!3d13.6891793!4d108.0857264!16s%2Fg%2F11l1y2s887?hl=vi&amp;entry=ttu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="google-review-link"
+              >
+                Đánh giá trên Google Maps
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500">
+        &copy; <span id="year">2026</span> HEM GAMING — Ngã tư Hoàng Hoa Thám. Mở cửa phục vụ anh em game thủ 24/7.
+        <a href="/tuyen-dung" class="ml-2 font-semibold text-neonCyan hover:underline">Tuyển dụng</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NÚT CHAT ZALO / MESSENGER NỔI GÓC DƯỚI BÊN PHẢI (xếp phía trên bong bóng Live Chat) -->
+  <div class="social-links mx-auto flex max-w-6xl items-center justify-center gap-3 px-4 py-6">
+    <a
+      href="https://zalo.me/0986566208"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat Zalo đặt máy Hem Gaming"
+      class="group flex h-11 w-11 items-center justify-center gap-2 rounded-full bg-[#0068FF] text-sm font-extrabold text-white shadow-lg shadow-blue-600/40 transition hover:scale-105 sm:h-auto sm:w-auto sm:px-4 sm:py-2.5"
+    >
+      <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white text-[11px] font-black text-[#0068FF]">Zalo</span>
+      <span class="hidden sm:inline">Chat Zalo</span>
+    </a>
+
+    <a
+      href="https://www.facebook.com/hemgamingcenter"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Fanpage Facebook Hem Gaming"
+      class="group flex h-11 w-11 items-center justify-center gap-2 rounded-full bg-gradient-to-tr from-[#00B2FF] to-[#006AFF] text-sm font-extrabold text-white shadow-lg shadow-sky-500/40 transition hover:scale-105 sm:h-auto sm:w-auto sm:px-4 sm:py-2.5"
+    >
+      <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2C6.477 2 2 6.145 2 11.259c0 2.913 1.454 5.512 3.726 7.21V22l3.405-1.869c.909.252 1.87.388 2.869.388 5.523 0 10-4.145 10-9.26C22 6.145 17.523 2 12 2Zm1.007 12.463-2.548-2.718-4.97 2.718 5.468-5.804 2.611 2.718 4.907-2.718-5.468 5.804Z" />
+      </svg>
+      <span class="hidden sm:inline">Messenger</span>
+    </a>
+  </div>
+
+  <!-- NATIVE MODAL DIALOG: ĐẶT MÁY -->
+  <dialog
+    id="booking-dialog"
+    closedby="any"
+    aria-labelledby="booking-title"
+    class="m-auto w-[min(92vw,28rem)] rounded-2xl border border-neonCyan/40 bg-bgCard p-6 text-slate-200 shadow-2xl"
+  >
+    <div class="flex items-start justify-between gap-4">
+      <div>
+        <span class="text-xs font-extrabold uppercase tracking-wider text-neonCyan">Giữ chỗ nhanh 24/7</span>
+        <h1 id="booking-title" class="mt-1 text-xl font-black text-white">Đặt Máy Hem Gaming</h1>
+      </div>
+      <form method="dialog">
+        <button
+          value="cancel"
+          aria-label="Đóng hộp thoại"
+          class="rounded-lg border border-slate-700 p-1.5 text-slate-400 transition hover:border-slate-500 hover:text-white"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <div class="mt-4 grid grid-cols-2 gap-3">
+      <a
+        href="tel:0986566208"
+        class="flex items-center justify-center gap-2 rounded-xl bg-neonOrange py-3 text-sm font-extrabold text-slate-950 transition hover:brightness-110"
+      >
+        Gọi 0986566208
+      </a>
+      <a
+        href="https://zalo.me/0986566208"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex items-center justify-center gap-2 rounded-xl bg-[#0068FF] py-3 text-sm font-extrabold text-white transition hover:brightness-110"
+      >
+        Nhắn Zalo Ngay
+      </a>
+    </div>
+
+    <form id="booking-form" class="mt-5 space-y-3 border-t border-slate-800 pt-4">
+      <div id="booking-customer-fields" class="space-y-3" hidden>
+        <p class="text-xs leading-relaxed text-slate-400">Thu ngân sẽ liên hệ để xác nhận. Vui lòng cung cấp đúng số điện thoại; khi được hỏi, đọc 3 số cuối để xác minh.</p>
+        <div>
+          <label for="booking-customer-name" class="mb-1 block text-xs font-bold text-slate-300">Tên của bạn</label>
+          <input id="booking-customer-name" type="text" maxlength="80" autocomplete="name" class="w-full rounded-xl border border-slate-700 bg-bgDark px-3 py-2.5 text-sm text-white">
+        </div>
+        <div>
+          <label for="booking-customer-phone" class="mb-1 block text-xs font-bold text-slate-300">Số điện thoại</label>
+          <input id="booking-customer-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Ví dụ: 0986 566 208" class="w-full rounded-xl border border-slate-700 bg-bgDark px-3 py-2.5 text-sm text-white">
+        </div>
+      </div>
+      <div>
+        <label for="booking-rig" class="mb-1 block text-xs font-bold text-slate-300">Chọn dàn máy</label>
+        <select id="booking-rig" class="w-full rounded-xl border border-slate-700 bg-bgDark px-3 py-2.5 text-sm text-white">
+          <option value="Dàn Thường (10.000đ/h - i5-12100F / GTX 1660 Super)">Dàn Thường (10.000đ/h)</option>
+          <option value="Dàn VIP (10.000đ/h - i5-12400F / GTX 1660 Super)">Dàn VIP (10.000đ/h)</option>
+          <option value="Dàn Thi Đấu (10.000đ/h - i5-12400F / RTX 3050)">Dàn Thi Đấu (10.000đ/h)</option>
+        </select>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label for="booking-room" class="mb-1 block text-xs font-bold text-slate-300">Khu vực phòng</label>
+          <select id="booking-room" class="w-full rounded-xl border border-slate-700 bg-bgDark px-3 py-2.5 text-sm text-white">
+            <option value="Phòng máy lạnh 24/7">Phòng máy lạnh</option>
+            <option value="Phòng hút thuốc (không máy lạnh)">Phòng hút thuốc</option>
+          </select>
+        </div>
+        <div>
+          <label for="booking-qty" class="mb-1 block text-xs font-bold text-slate-300">Số lượng máy</label>
+          <input id="booking-qty" type="number" min="1" max="20" value="1" required autofocus class="w-full rounded-xl border border-slate-700 bg-bgDark px-3 py-2.5 text-sm text-white">
+        </div>
+      </div>
+
+      <button
+        id="booking-submit"
+        type="submit"
+        class="w-full rounded-xl border border-neonCyan bg-neonCyan/15 py-2.5 text-sm font-extrabold text-neonCyan transition hover:bg-neonCyan hover:text-bgDark"
+      >
+        Sao chép tin nhắn đặt máy &amp; Mở Zalo
+      </button>
+    </form>
+  </dialog>
+
+  <!-- Toast notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-20 left-1/2 z-50 -translate-x-1/2 rounded-xl border border-neonCyan/40 bg-bgCard px-4 py-2.5 text-xs font-bold text-white opacity-0 shadow-xl transition-opacity duration-200 sm:text-sm"
+  ></div>
+
+  <script src="./public-config.js"></script>
+  <script src="./main.js" type="module"></script>
+
+  <script src="./widget.js" defer></script>
+</body>
+</html>
+

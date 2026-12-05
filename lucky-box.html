@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0f">
+  <meta name="description" content="HẺM Lucky Box gợi ý ngẫu nhiên một món trong menu HẺM Gaming để bạn tham khảo và gọi tại quầy.">
+  <title>HẺM LUCKY BOX — Gợi ý món | HẺM GAMING</title>
+  <link rel="icon" type="image/jpeg" href="/logohem.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/lucky-box.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Về trang chủ HẺM GAMING">
+      <img src="/logohem.jpg" width="50" height="44" alt="">
+      <span>HẺM <strong>GAMING</strong></span>
+    </a>
+    <a class="back-link" href="/#menu-do-an">
+      <span aria-hidden="true">←</span> Xem menu
+    </a>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> HẺM MENU PICKER</div>
+      <h1 id="page-title">HẺM <span>LUCKY BOX</span></h1>
+      <p class="intro-copy">Chưa biết gọi gì? Để HẺM chọn ngẫu nhiên một món trong menu cho bạn.</p>
+      <p class="notice">
+        Đây chỉ là gợi ý món ăn, thức uống để tham khảo — không phải quà tặng hay khuyến mãi.
+        Gọi món và thanh toán tại quầy nhé.
+      </p>
+    </section>
+
+    <section class="game-panel" aria-label="Hòm gợi ý món">
+      <div class="panel-topline">
+        <span class="panel-label"><span aria-hidden="true">✦</span> HẺM PICKER</span>
+        <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="false">
+          <span aria-hidden="true" id="sound-icon">♪</span>
+          <span id="sound-label">Âm thanh: tắt</span>
+        </button>
+      </div>
+
+      <div class="reel-window" id="reel-window" aria-label="Dải món gợi ý chạy ngang">
+        <div class="reel-marker" aria-hidden="true">
+          <span></span>
+        </div>
+        <ol class="reel-track" id="reel-track" aria-hidden="true"></ol>
+        <div class="reel-fade reel-fade--left" aria-hidden="true"></div>
+        <div class="reel-fade reel-fade--right" aria-hidden="true"></div>
+      </div>
+
+      <div class="game-controls">
+        <p id="game-status" class="game-status" role="status" aria-live="polite">
+          Bấm nút bên dưới để nhận một gợi ý ngẫu nhiên từ menu.
+        </p>
+        <button id="spin-button" class="spin-button" type="button">
+          <span class="button-icon" aria-hidden="true">◈</span>
+          <span>MỞ HÒM GỢI Ý</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <span class="control-caption">Chọn ngẫu nhiên · Không tính tiền · Gọi món tại quầy</span>
+      </div>
+    </section>
+
+    <section class="menu-preview" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MÓN CÓ THỂ ĐƯỢC GỢI Ý</span>
+          <h2 id="menu-title">Một vòng menu HẺM</h2>
+        </div>
+        <a href="/#menu-do-an" class="menu-link">Xem menu &amp; giá <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="menu-grid" id="menu-grid" aria-label="Món ăn và thức uống có trong gợi ý"></ul>
+    </section>
+
+    <footer class="page-footer">
+      <a href="/" class="footer-brand">VÀO HẺM <span>—</span> BẬT CHẤT</a>
+      <p>Kết quả chỉ mang tính tham khảo. Món gọi thực tế và giá theo menu tại quầy.</p>
+    </footer>
+  </main>
+
+    <audio id="opening-sound" src="/opencase.mp3" preload="auto" hidden></audio>
+
+  <dialog id="result-dialog" class="result-dialog" aria-labelledby="result-title">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" aria-label="Đóng kết quả">×</button>
+    </form>
+    <span class="result-kicker">HẺM GỢI Ý CHO BẠN</span>
+    <div id="result-icon" class="result-icon" aria-hidden="true"></div>
+    <h2 id="result-title">Món dành cho bạn</h2>
+    <p id="result-price" class="result-price"></p>
+    <p class="result-note">Thích món này? Gọi món và thanh toán tại quầy nha.</p>
+    <div class="result-actions">
+      <button id="spin-again" class="spin-again" type="button">Thử gợi ý khác</button>
+      <a class="counter-link" href="/#menu-do-an">Xem menu</a>
+    </div>
+  </dialog>
+
+  <script src="/lucky-box-core.js" defer></script>
+  <script src="/lucky-box.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Thu ngân · HEM Gaming</title>
+  <link rel="icon" type="image/x-icon" href="/hemicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="icon-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8"/><path d="M3 3v5h5m4-1v5l3 2"/></symbol>
+    <symbol id="icon-receipt" viewBox="0 0 24 24"><path d="M4 3v18l3-2 3 2 3-2 3 2 4-2V3l-4 2-3-2-3 2-3-2-3 2Z"/><path d="M8 9h8m-8 4h8m-8 4h4"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5m-5 5V3"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-5 5"/></symbol>
+    <symbol id="icon-settings" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1-.1 1.8Z" transform="translate(-1 -2) scale(1.05)"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="icon-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+    <symbol id="icon-wallet" viewBox="0 0 24 24"><path d="M20 8V5a2 2 0 0 0-2-2H5a3 3 0 0 0 0 6h15v11H5a3 3 0 0 1-3-3V6"/><path d="M20 12h-4a2 2 0 0 0 0 4h4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="icon-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="icon-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+    <symbol id="icon-edit" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l4-.8L19.6 7.6a2.1 2.1 0 0 0-3-3L5 16.2 4 20Z"/></symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"/></symbol>
+    <symbol id="icon-drink" viewBox="0 0 24 24"><path d="M5 3h14l-2 18H7L5 3Z"/><path d="M6 8h12m-10 5h8M10 3V1m4 2V1"/></symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="m13 2-3 9h7L8 22l3-9H4l9-11Z"/></symbol>
+    <symbol id="icon-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Zm4 4a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></symbol>
+    <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 2.6 17.3A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.7L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4m0 4h.01"/></symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 1v4m6-4v4m-6 14v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="icon-logout" viewBox="0 0 24 24"><path d="M10 17l5-5-5-5m5 5H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></symbol>
+    <symbol id="icon-food" viewBox="0 0 24 24"><path d="M3 3v7a4 4 0 0 0 8 0V3M7 3v18m10-18v18m0-18c2.2 2.2 3 5.2 3 9h-3"/></symbol>
+    <symbol id="icon-chef-hat" viewBox="0 0 24 24"><path d="M6 10a4 4 0 1 1 7-2.65A4.5 4.5 0 1 1 18 14v5H6v-5a4 4 0 0 1 0-4Z"/><path d="M6 15h12m-10 4v2m8-2v2"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 8 9 5 9-5m-18 0v9l9 5 9-5V8m-9 5v9"/></symbol>
+    <symbol id="icon-tag" viewBox="0 0 24 24"><path d="M20 13 11 22l-9-9V2h11l7 7a3 3 0 0 1 0 4Z"/><circle cx="7" cy="7" r="1"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Điều hướng thu ngân">
+      <a class="brand-lockup" href="/" aria-label="HEM Gaming, về trang chủ">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-wordmark"><strong>HEM <span>GAMING</span></strong><small>CONTROL CENTER</small></span>
+      </a>
+      <span class="nav-section-label">VẬN HÀNH</span>
+      <nav class="primary-nav" aria-label="Chức năng">
+        <button class="nav-item is-active" type="button" data-view="map" aria-label="Quản lý máy" aria-current="page" title="Quản lý máy">
+          <svg aria-hidden="true"><use href="#icon-grid"></use></svg><span>Quản lý máy</span>
+        </button>
+        <button class="nav-item" type="button" data-view="members" aria-label="Quản lý hội viên" title="Hội viên">
+          <svg aria-hidden="true"><use href="#icon-users"></use></svg><span>Hội viên</span>
+        </button>
+        <button class="nav-item" type="button" data-view="bookings" aria-label="Lịch đặt máy" title="Lịch đặt máy">
+          <svg aria-hidden="true"><use href="#icon-calendar"></use></svg><span>Lịch đặt máy</span><span id="nav-booking-count" class="nav-count" hidden>0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="pos" aria-label="POS thu ngân và F&B" title="POS bán hàng">
+          <svg aria-hidden="true"><use href="#icon-bolt"></use></svg><span>POS bán hàng</span>
+        </button>
+        <button class="nav-item nav-item--kitchen" type="button" data-view="kitchen" aria-label="Nhà bếp, đơn F&B đang chờ" title="Nhà bếp">
+          <svg aria-hidden="true"><use href="#icon-chef-hat"></use></svg><span>Nhà bếp</span><span id="nav-kitchen-count" class="nav-count" hidden>0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="foodhub" aria-label="Đơn đồ ăn và menu" title="Đơn đồ ăn &amp; Menu">
+          <svg aria-hidden="true"><use href="#icon-food"></use></svg><span>Đơn đồ ăn &amp; Menu</span><span id="nav-foodhub-count" class="nav-count" hidden>0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="reconcile" aria-label="Đối soát thanh toán" title="Đối soát thanh toán">
+          <svg aria-hidden="true"><use href="#icon-check"></use></svg><span>Đối soát</span><span id="nav-reconcile-count" class="nav-count" hidden>0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="inventory" aria-label="Quản lý kho" title="Quản lý kho">
+          <svg aria-hidden="true"><use href="#icon-box"></use></svg><span>Kho</span>
+        </button>
+        <button class="nav-item" type="button" data-view="services" aria-label="Sản phẩm và dịch vụ" title="Sản phẩm và dịch vụ">
+          <svg aria-hidden="true"><use href="#icon-tag"></use></svg><span>Sản phẩm &amp; dịch vụ</span>
+        </button>
+        <button class="nav-item" type="button" data-view="chat" aria-label="Tin nhắn khách" title="Tin nhắn khách">
+          <svg aria-hidden="true"><use href="#icon-message"></use></svg><span>Chat</span><span id="chat-count" class="nav-count" hidden>0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="transactions" aria-label="Lịch sử giao dịch" title="Lịch sử giao dịch">
+          <svg aria-hidden="true"><use href="#icon-history"></use></svg><span>Lịch sử giao dịch</span>
+        </button>
+        <button class="nav-item" type="button" data-view="shift" aria-label="Báo cáo ca" title="Báo cáo ca">
+          <svg aria-hidden="true"><use href="#icon-chart"></use></svg><span>Báo cáo ca</span>
+        </button>
+        <button class="nav-item" type="button" data-view="settings" aria-label="Cài đặt" title="Cài đặt">
+          <svg aria-hidden="true"><use href="#icon-settings"></use></svg><span>Cài đặt</span>
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <span id="staff-avatar" class="staff-avatar" aria-hidden="true">T</span>
+        <span class="sidebar-staff"><strong id="staff-name">NV: Thu ngân</strong><small id="sidebar-shift">Ca sáng · 08:00–16:00</small></span>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-context">
+          <span class="breadcrumb">Vận hành</span>
+          <svg aria-hidden="true"><use href="#icon-chevron"></use></svg>
+          <strong id="topbar-title">Tổng quan máy</strong>
+        </div>
+        <label class="global-search">
+          <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input id="machine-search" type="search" placeholder="Tìm số máy hoặc tên khách..." autocomplete="off" aria-label="Tìm theo số máy hoặc tên khách">
+          <kbd>Ctrl K</kbd>
+        </label>
+        <div class="topbar-actions">
+          <div class="shift-chip">
+            <span class="shift-pulse" aria-hidden="true"></span>
+            <span><strong id="shift-label">Ca sáng · 08:00–16:00</strong><small id="shift-clock">--:--:--</small></span>
+          </div>
+          <button id="admin-logout" class="icon-button" type="button" aria-label="Đăng xuất thu ngân" title="Đăng xuất">
+            <svg aria-hidden="true"><use href="#icon-logout"></use></svg>
+          </button>
+          <span class="topbar-divider" aria-hidden="true"></span>
+          <span id="staff-avatar-top" class="staff-avatar staff-avatar--top" aria-label="NV: Thu ngân">T</span>
+        </div>
+      </header>
+
+      <main class="content" id="main-content">
+        <section class="page-view" data-view-panel="map" aria-labelledby="map-title">
+          <div class="map-layout">
+            <section class="map-column">
+              <header class="machines-page-header">
+                <div class="machines-title-group">
+                  <span class="machines-title-icon" aria-hidden="true"><svg><use href="#icon-monitor"></use></svg></span>
+                  <div>
+                    <div class="machines-title-line">
+                      <h1 id="map-title">Tổng quan máy</h1>
+                      <span class="live-status" role="status"><span class="live-dot" aria-hidden="true"></span><span id="conn-status">Đang kết nối</span></span>
+                    </div>
+                    <p>Theo dõi máy, khu vực và yêu cầu đặt chỗ theo thời gian thực.</p>
+                  </div>
+                </div>
+                <button class="machines-quick-book-btn" type="button" onclick="document.querySelector('[data-view=bookings]')?.click()">
+                  <svg aria-hidden="true"><use href="#icon-calendar"></use></svg>
+                  <span>Đặt máy nhanh</span>
+                </button>
+              </header>
+
+              <div class="map-toolbar">
+                <div id="zone-filters" class="zone-filters" role="group" aria-label="Lọc khu vực">
+                  <button type="button" class="zone-filter is-active" data-zone="all" aria-pressed="true">Tất cả <span id="filter-all-count">0</span></button>
+                </div>
+                <span class="sample-note">Dữ liệu máy đồng bộ trực tiếp</span>
+              </div>
+              <div class="machine-bulk-controls">
+                <button id="machine-selection-toggle" class="button button--secondary" type="button" aria-pressed="false">Chọn nhiều máy</button>
+                <div id="machine-bulk-toolbar" class="machine-bulk-toolbar" hidden>
+                  <span id="machine-selection-count" class="machine-selection-count" aria-live="polite">0 máy đã chọn</span>
+                  <button id="machine-select-visible" class="button button--secondary" type="button">Chọn máy đang hiển thị</button>
+                  <button id="machine-clear-selection" class="button button--secondary" type="button">Bỏ chọn</button>
+                  <label class="sr-only" for="machine-bulk-status">Trạng thái mới cho các máy đã chọn</label>
+                  <select id="machine-bulk-status" aria-label="Trạng thái mới cho các máy đã chọn">
+                    <option value="available">Máy trống</option>
+                    <option value="occupied">Đang hoạt động</option>
+                    <option value="maintenance">Đang bảo trì</option>
+                  </select>
+                  <button id="machine-bulk-apply" class="button button--primary" type="button" disabled>Áp dụng</button>
+                  <button id="machine-selection-done" class="button button--secondary" type="button">Xong</button>
+                </div>
+              </div>
+
+              <section class="status-overview" aria-label="Tổng quan trạng thái máy">
+                <article class="status-stat status-stat--total">
+                  <span class="status-stat__icon"><svg aria-hidden="true"><use href="#icon-monitor"></use></svg></span>
+                  <span class="status-stat__copy"><small>Tổng số máy</small><strong id="total-count" class="mono">0</strong></span>
+                </article>
+                <article class="status-stat status-stat--active">
+                  <span class="status-stat__icon"><span class="status-dot"></span></span>
+                  <span class="status-stat__copy"><small>Đang hoạt động</small><strong id="occupied-count" class="mono">0</strong></span>
+                </article>
+                <article class="status-stat status-stat--available">
+                  <span class="status-stat__icon"><span class="status-dot"></span></span>
+                  <span class="status-stat__copy"><small>Máy trống</small><strong id="available-count" class="mono">0</strong></span>
+                </article>
+                <article class="status-stat status-stat--reserved">
+                  <span class="status-stat__icon"><span class="status-dot"></span></span>
+                  <span class="status-stat__copy"><small>Đặt trước</small><strong id="reserved-count" class="mono">0</strong></span>
+                </article>
+                <article class="status-stat status-stat--maintenance">
+                  <span class="status-stat__icon"><span class="status-dot"></span></span>
+                  <span class="status-stat__copy"><small>Bảo trì</small><strong id="maintenance-count" class="mono">0</strong></span>
+                </article>
+              </section>
+
+              <section class="map-surface" aria-labelledby="machine-list-title">
+                <div class="map-surface__heading">
+                  <div><h2 id="machine-list-title">Khu vực máy</h2><p id="map-result-count">Đang tải sơ đồ...</p></div>
+                  <div class="map-legend" aria-label="Chú thích trạng thái">
+                    <span><i class="legend-marker legend-marker--active"></i>Đang hoạt động</span>
+                    <span><i class="legend-marker legend-marker--available"></i>Trống</span>
+                    <span><i class="legend-marker legend-marker--reserved"></i>Đặt trước</span>
+                    <span><i class="legend-marker legend-marker--maintenance"></i>Bảo trì</span>
+                  </div>
+                </div>
+                <div id="machine-grid" class="machine-grid" aria-label="Sơ đồ máy theo khu vực"></div>
+                <div id="machine-empty" class="empty-message" hidden role="status">
+                  <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                  <strong>Không tìm thấy máy phù hợp</strong>
+                  <span>Thử mã máy, tên hội viên hoặc khu vực khác.</span>
+                </div>
+              </section>
+            </section>
+
+            <aside class="control-column" aria-label="Điều khiển máy và đặt chỗ">
+              <section class="control-card machine-booking-preview-card" aria-labelledby="machine-booking-preview-title">
+                <div class="section-title-row">
+                  <div><p class="eyebrow">Cần xử lý</p><h2 id="machine-booking-preview-title">Yêu cầu đặt máy</h2></div>
+                  <span id="machine-booking-preview-count" class="machine-booking-count" role="status" aria-live="polite" aria-atomic="true" aria-label="Số yêu cầu đang chờ">0</span>
+                </div>
+                <div id="machine-booking-preview" class="machine-booking-preview"></div>
+                <button id="machine-booking-view-all" class="machine-booking-view-all" type="button">Xem tất cả yêu cầu</button>
+              </section>
+
+              <section class="control-card machine-quick-stats" aria-labelledby="machine-quick-stats-title">
+                <div class="section-title-row">
+                  <div><p class="eyebrow">Tình hình hiện tại</p><h2 id="machine-quick-stats-title">Thống kê nhanh</h2></div>
+                  <span class="stats-live-tag"><span class="live-dot" aria-hidden="true"></span>Realtime</span>
+                </div>
+                <div class="machine-occupancy">
+                  <div class="machine-occupancy__heading">
+                    <span>Tỷ lệ máy đang hoạt động</span>
+                    <strong id="machine-occupancy-rate">0%</strong>
+                  </div>
+                  <div class="machine-occupancy__track" role="progressbar" aria-label="Tỷ lệ máy đang hoạt động" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <span id="machine-occupancy-bar"></span>
+                  </div>
+                  <p id="machine-occupancy-caption">0 / 0 máy đang hoạt động</p>
+                </div>
+                <div class="machine-quick-stats__rows">
+                  <div><span class="machine-quick-stats__label"><i class="machine-quick-stats__dot machine-quick-stats__dot--available"></i>Máy trống</span><strong id="machine-quick-available">0</strong></div>
+                  <div><span class="machine-quick-stats__label"><i class="machine-quick-stats__dot machine-quick-stats__dot--reserved"></i>Đặt trước</span><strong id="machine-quick-reserved">0</strong></div>
+                  <div><span class="machine-quick-stats__label"><i class="machine-quick-stats__dot machine-quick-stats__dot--maintenance"></i>Bảo trì</span><strong id="machine-quick-maintenance">0</strong></div>
+                </div>
+              </section>
+
+              <section class="control-card selected-machine">
+                <div class="control-card__heading">
+                  <div><p class="eyebrow">Máy đang chọn</p><h2 id="selected-code" class="mono">Đang tải</h2></div>
+                  <span id="selected-status" class="machine-status-badge">Đang tải</span>
+                </div>
+                <div class="selected-machine__visual" aria-hidden="true"><svg><use href="#icon-monitor"></use></svg><span></span></div>
+                <div id="selected-session" class="selected-session"></div>
+                <div class="spec-row"><svg aria-hidden="true"><use href="#icon-monitor"></use></svg><span id="selected-specs">Khu vực đang tải</span></div>
+                <div class="field-label-row"><label for="status-select">Đổi trạng thái máy</label></div>
+                <div class="status-action-row">
+                  <select id="status-select" aria-label="Trạng thái máy đang chọn" disabled>
+                    <option value="available">Máy trống</option>
+                    <option value="occupied">Đang hoạt động</option>
+                    <option value="reserved">Đặt trước</option>
+                    <option value="maintenance">Đang bảo trì</option>
+                  </select>
+                  <button id="status-save" class="button button--secondary" type="button" disabled>Lưu</button>
+                </div>
+                <p id="status-feedback" class="inline-feedback" role="status" hidden></p>
+              </section>
+
+              <section id="booking-panel" class="control-card booking-panel">
+                <div class="section-title-row">
+                  <div><p class="eyebrow">Giữ chỗ tại quầy</p><h2>Đặt máy</h2></div>
+                  <span class="section-icon section-icon--purple"><svg aria-hidden="true"><use href="#icon-calendar"></use></svg></span>
+                </div>
+                <p class="section-description">Số điện thoại không bắt buộc. Nếu có, thu ngân xác minh bằng 3 số cuối.</p>
+                <form id="booking-form" class="operation-form">
+                  <label for="booking-name">Tên khách</label>
+                  <input id="booking-name" name="name" type="text" maxlength="80" placeholder="Ví dụ: Nguyễn Minh Anh" autocomplete="name" required>
+                  <label for="booking-phone">Số điện thoại</label>
+                  <input id="booking-phone" name="phone" type="tel" inputmode="tel" placeholder="09xx xxx xxx (không bắt buộc)" autocomplete="tel">
+                  <label for="booking-room">Khu vực phục vụ</label>
+                  <select id="booking-room" name="room">
+                    <option value="Phòng máy lạnh 24/7">Phòng máy lạnh</option>
+                    <option value="Phòng hút thuốc (không máy lạnh)">Phòng hút thuốc</option>
+                  </select>
+                  <button id="booking-submit" class="button button--primary button--wide" type="submit">
+                    <svg aria-hidden="true"><use href="#icon-check"></use></svg><span>Xác nhận đặt máy</span>
+                  </button>
+                  <p id="booking-feedback" class="inline-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+              </section>
+
+              <section id="verify-panel" class="control-card verify-panel" hidden>
+                <div class="section-title-row">
+                  <div><p class="eyebrow">Yêu cầu trực tuyến</p><h2>Chờ xác minh</h2></div>
+                  <span class="section-icon section-icon--amber"><svg aria-hidden="true"><use href="#icon-alert"></use></svg></span>
+                </div>
+                <div id="selected-booking-details"></div>
+                <form id="verify-form" class="verify-form">
+                  <label id="verify-digits-label" for="verify-digits">Nhập 3 số cuối điện thoại</label>
+                  <div class="form-pair form-pair--verify">
+                    <input id="verify-digits" type="text" inputmode="numeric" pattern="[0-9]{3}" maxlength="3" placeholder="000" autocomplete="off">
+                    <button class="button button--primary" type="submit">Xác minh</button>
+                  </div>
+                  <p id="verify-feedback" class="inline-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+                <button id="booking-cancel" class="text-button text-button--danger" type="button">Hủy yêu cầu và trả máy</button>
+              </section>
+
+              <section id="topup-panel" class="control-card topup-panel" hidden>
+                <div class="section-title-row">
+                  <div><p class="eyebrow">Thời gian chơi</p><h2>Nạp thêm giờ</h2></div>
+                  <span class="section-icon section-icon--purple"><svg aria-hidden="true"><use href="#icon-bolt"></use></svg></span>
+                </div>
+                <p class="section-description">Hội viên và số dư đang được đồng bộ từ FNet; thao tác nạp giờ chưa kết nối tại đây.</p>
+              </section>
+
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-view members-page" data-view-panel="members" aria-labelledby="members-title" hidden>
+          <header class="members-header">
+            <div class="members-title-group">
+              <span class="members-title-icon" aria-hidden="true"><svg><use href="#icon-users"></use></svg></span>
+              <div>
+                <p class="eyebrow">FNET / MEMBER DIRECTORY</p>
+                <h1 id="members-title">Hội viên</h1>
+                <p>Tra cứu thông tin và số dư được đồng bộ từ FNet. Dữ liệu chỉ xem tại đây.</p>
+              </div>
+            </div>
+            <button id="members-refresh" class="button button--secondary" type="button">Làm mới danh sách</button>
+          </header>
+
+          <section class="members-summary" aria-label="Tổng quan hội viên">
+            <article class="members-summary-card">
+              <span class="members-summary-card__label">Tổng hội viên</span>
+              <strong id="members-total-count" class="mono">—</strong>
+            </article>
+            <article class="members-summary-card">
+              <span class="members-summary-card__label">Đồng bộ gần nhất</span>
+              <strong id="members-last-sync">Chưa có dữ liệu</strong>
+            </article>
+            <article class="members-summary-card members-summary-card--source">
+              <span class="members-summary-card__label">Nguồn dữ liệu</span>
+              <strong>FNet · Chỉ xem</strong>
+            </article>
+          </section>
+
+          <section class="members-panel" aria-labelledby="members-list-title">
+            <header class="members-panel-heading">
+              <div>
+                <h2 id="members-list-title">Danh sách hội viên</h2>
+                <p id="members-result-count" role="status" aria-live="polite">Đang chờ tải dữ liệu</p>
+              </div>
+              <span class="members-search-hint">Tìm bằng ô tìm kiếm phía trên</span>
+            </header>
+            <p id="members-feedback" class="members-feedback" role="status" aria-live="polite" hidden></p>
+            <div class="members-table-scroll">
+              <table class="members-table" aria-label="Danh sách hội viên FNet">
+                <thead>
+                  <tr>
+                    <th scope="col">Mã FNet</th>
+                    <th scope="col">Tài khoản</th>
+                    <th scope="col">Họ tên</th>
+                    <th scope="col">Điện thoại</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Số dư</th>
+                    <th scope="col">Tiền miễn phí</th>
+                    <th scope="col">Khuyến mãi</th>
+                    <th scope="col">Đăng nhập cuối</th>
+                  </tr>
+                </thead>
+                <tbody id="members-table-body">
+                  <tr><td class="members-table-empty" colspan="9">Đang tải danh sách hội viên…</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <footer class="members-panel-footer">Thông tin cá nhân và số dư chỉ hiển thị trong phiên thu ngân đã đăng nhập.</footer>
+          </section>
+        </section>
+
+        <section class="page-view booking-page" data-view-panel="bookings" aria-labelledby="bookings-title" hidden>
+          <header class="booking-page-header">
+            <div class="booking-page-heading">
+              <span class="booking-page-icon" aria-hidden="true"><svg><use href="#icon-calendar"></use></svg></span>
+              <div>
+                <p class="eyebrow">Điều phối phòng máy</p>
+                <h1 id="bookings-title">Quản lý đặt máy</h1>
+                <p>Danh sách hiển thị giờ nhận yêu cầu và thời điểm khách dự kiến đến.</p>
+              </div>
+            </div>
+            <div class="booking-page-actions">
+              <span id="booking-connection-status" class="booking-connection-status" data-state="connecting" role="status">
+                <span class="live-dot" aria-hidden="true"></span><span id="booking-connection-label">Đang kết nối</span>
+              </span>
+              <button id="booking-quick-book" class="booking-quick-book" type="button">
+                <svg aria-hidden="true"><use href="#icon-plus"></use></svg><span>Đặt máy nhanh</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="booking-date-tools">
+            <div>
+              <p class="eyebrow">Lọc thời điểm tiếp nhận</p>
+              <span>Ngày khách gửi yêu cầu đặt máy</span>
+            </div>
+            <div class="booking-date-tools__actions">
+              <label class="sr-only" for="booking-date-filter">Lọc yêu cầu theo ngày nhận</label>
+              <input id="booking-date-filter" type="date">
+              <button id="booking-date-today" type="button">Hôm nay</button>
+              <button id="booking-date-all" type="button">Toàn bộ ngày</button>
+            </div>
+          </div>
+
+          <section class="booking-status-overview" aria-label="Tổng quan trạng thái máy">
+            <article class="booking-status-card booking-status-card--total">
+              <span class="booking-status-card__icon"><svg aria-hidden="true"><use href="#icon-monitor"></use></svg></span>
+              <span><small>Tổng số máy</small><strong id="booking-machine-total">0</strong></span>
+            </article>
+            <article class="booking-status-card booking-status-card--occupied">
+              <span class="booking-status-card__icon"><i></i></span>
+              <span><small>Đang sử dụng</small><strong id="booking-machine-occupied">0</strong></span>
+            </article>
+            <article class="booking-status-card booking-status-card--reserved">
+              <span class="booking-status-card__icon"><svg aria-hidden="true"><use href="#icon-calendar"></use></svg></span>
+              <span><small>Đặt trước</small><strong id="booking-machine-reserved">0</strong></span>
+            </article>
+            <article class="booking-status-card booking-status-card--available">
+              <span class="booking-status-card__icon"><svg aria-hidden="true"><use href="#icon-check"></use></svg></span>
+              <span><small>Máy trống</small><strong id="booking-machine-available">0</strong></span>
+            </article>
+          </section>
+
+          <section class="booking-zone-overview" aria-labelledby="booking-zone-overview-title">
+            <div class="booking-section-heading">
+              <div><p class="eyebrow">Trạng thái hiện tại</p><h2 id="booking-zone-overview-title">Máy theo khu vực</h2></div>
+              <div class="booking-status-legend" aria-label="Chú thích trạng thái máy">
+                <span><i class="legend-marker legend-marker--active"></i>Đang dùng</span>
+                <span><i class="legend-marker legend-marker--reserved"></i>Đặt trước</span>
+                <span><i class="legend-marker legend-marker--available"></i>Trống</span>
+                <span><i class="legend-marker legend-marker--maintenance"></i>Bảo trì</span>
+              </div>
+            </div>
+            <div id="booking-zone-overview" class="booking-zone-overview__rows"></div>
+          </section>
+
+          <div class="booking-page-grid">
+            <section class="booking-panel booking-requests-panel" aria-labelledby="booking-requests-title">
+              <div class="booking-section-heading booking-panel-heading">
+                <div><p class="eyebrow">Đang chờ xử lý</p><h2 id="booking-requests-title">Danh sách yêu cầu</h2></div>
+                <span id="booking-request-count" class="booking-request-count" role="status" aria-live="polite" aria-atomic="true">0 yêu cầu</span>
+              </div>
+              <div id="booking-zone-filters" class="booking-zone-filters" role="group" aria-label="Lọc yêu cầu theo khu"></div>
+              <div id="booking-list-view" class="booking-list-view"></div>
+            </section>
+
+            <aside class="booking-panel booking-customers-panel" aria-labelledby="booking-customers-title">
+              <div class="booking-section-heading booking-panel-heading">
+                <div><p class="eyebrow">Thông tin đã nhận</p><h2 id="booking-customers-title">Khách đặt máy</h2></div>
+                <span id="booking-customer-count" class="booking-request-count">0 khách</span>
+              </div>
+              <div id="booking-customer-list" class="booking-customer-list"></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-view business-view pos-page" data-view-panel="pos" aria-labelledby="pos-title" hidden>
+          <header class="business-heading">
+            <div><p class="business-kicker">HEM / POS</p><h1 id="pos-title">POS bán hàng</h1><p>Bán nhanh tại quầy hoặc gửi món tới máy đang chơi.</p></div>
+            <span class="business-live"><span aria-hidden="true"></span> Đồng bộ catalog</span>
+          </header>
+          <div class="pos-workspace">
+            <aside class="pos-categories" aria-labelledby="pos-categories-title">
+              <div class="business-panel-heading"><div><p class="business-kicker">DANH MỤC</p><h2 id="pos-categories-title">Danh mục</h2></div><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></div>
+              <div id="pos-category-filters" class="pos-category-list" role="group" aria-label="Lọc sản phẩm theo nhóm"></div>
+            </aside>
+            <section class="pos-products" aria-labelledby="pos-menu-title">
+              <div class="pos-menu-heading">
+                <h2 id="pos-menu-title"><svg aria-hidden="true"><use href="#icon-bolt"></use></svg>Thực đơn</h2>
+                <span id="pos-item-count" class="business-meta">Đang tải sản phẩm</span>
+              </div>
+              <div class="pos-toolbar">
+                <label class="pos-search-wrap" for="pos-search">
+                  <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                  <span class="sr-only">Tìm món, thức uống hoặc dịch vụ</span>
+                  <input id="pos-search" type="search" placeholder="Tìm món ăn / thức uống..." autocomplete="off">
+                </label>
+              </div>
+              <div id="pos-product-grid" class="pos-product-grid" aria-live="polite"></div>
+            </section>
+            <aside class="pos-ticket" aria-labelledby="pos-ticket-title">
+              <div class="pos-ticket-heading">
+                <div class="business-panel-heading"><div><p class="business-kicker">HÓA ĐƠN HIỆN TẠI</p><h2 id="pos-ticket-title">Đơn hàng</h2></div><span id="pos-cart-count" class="business-count">0</span></div>
+                <label class="sr-only" for="pos-pc-select">Vị trí phục vụ</label>
+                <select id="pos-pc-select" aria-label="Vị trí phục vụ"><option value="">Tại quầy</option></select>
+              </div>
+              <div id="pos-cart-items" class="pos-cart-items" aria-live="polite"></div>
+              <div class="pos-ticket-options">
+                <label for="pos-payment-method">Thanh toán bằng</label>
+                <select id="pos-payment-method"><option value="cash">Tiền mặt</option><option value="transfer">Chuyển khoản</option><option value="other">Khác</option></select>
+              </div>
+              <div class="pos-total"><span>Tổng thanh toán</span><strong id="pos-total">0đ</strong></div>
+              <div id="pos-cash-payment" class="pos-cash-payment" hidden>
+                <div class="pos-cash-entry">
+                  <label for="pos-cash-received">Tiền khách đưa</label>
+                  <div class="pos-cash-input-wrap">
+                    <input id="pos-cash-received" type="number" min="0" max="1000000000" step="1" inputmode="numeric" placeholder="Nhập số tiền" aria-describedby="pos-cash-hint pos-cash-shortfall">
+                    <span>đ</span>
+                  </div>
+                  <small id="pos-cash-hint">Nhập số tiền khách đưa để tính tiền thối.</small>
+                </div>
+                <div class="pos-cash-change" role="status" aria-live="polite">
+                  <span>Tiền thối</span>
+                  <strong id="pos-cash-change">0đ</strong>
+                </div>
+                <p id="pos-cash-shortfall" class="pos-cash-shortfall" role="status" aria-live="polite" hidden></p>
+              </div>
+              <div class="pos-actions">
+                <button id="pos-checkout" class="pos-checkout" type="button" disabled><svg aria-hidden="true"><use href="#icon-wallet"></use></svg><span>Thanh toán tại quầy</span></button>
+                <button id="pos-send-food-order" class="pos-send-food-order" type="button" disabled><svg aria-hidden="true"><use href="#icon-food"></use></svg><span>Gửi order tới máy</span></button>
+              </div>
+              <p id="pos-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-view business-view kitchen-page" data-view-panel="kitchen" aria-labelledby="kitchen-title" hidden>
+          <header class="business-heading">
+            <div><p class="business-kicker">HEM / KITCHEN DISPLAY</p><h1 id="kitchen-title">Nhà bếp</h1><p>Theo dõi món mới nhận, đang chuẩn bị và sẵn sàng giao tới máy.</p></div>
+            <span class="business-live"><span aria-hidden="true"></span> Cập nhật đơn trực tiếp</span>
+          </header>
+          <section class="kitchen-overview" aria-label="Tổng quan đơn bếp">
+            <article class="kitchen-stat kitchen-stat--new">
+              <span class="kitchen-stat__icon"><svg aria-hidden="true"><use href="#icon-monitor"></use></svg></span>
+              <span><small>Đơn chờ chế biến</small><strong id="kitchen-pending-count">0</strong></span>
+            </article>
+            <article class="kitchen-stat kitchen-stat--preparing">
+              <span class="kitchen-stat__icon"><svg aria-hidden="true"><use href="#icon-clock"></use></svg></span>
+              <span><small>Đang chế biến</small><strong id="kitchen-preparing-count">0</strong></span>
+            </article>
+            <article class="kitchen-stat kitchen-stat--completed">
+              <span class="kitchen-stat__icon"><svg aria-hidden="true"><use href="#icon-check"></use></svg></span>
+              <span><small>Đã hoàn thành hôm nay</small><strong id="kitchen-completed-count">0</strong></span>
+            </article>
+            <article class="kitchen-stat kitchen-stat--time">
+              <span class="kitchen-stat__icon"><svg aria-hidden="true"><use href="#icon-chart"></use></svg></span>
+              <span><small>Thời gian chuẩn bị TB</small><strong id="kitchen-average-time">—</strong></span>
+            </article>
+          </section>
+          <div class="kitchen-workspace" id="kitchen-workspace">
+            <section class="kitchen-board-pane" aria-labelledby="active-food-orders-title">
+              <div class="kitchen-filter-tabs" role="group" aria-label="Lọc đơn bếp">
+                <button class="kitchen-filter is-active" type="button" data-kitchen-filter="pending" aria-pressed="true">Đơn mới <span id="kitchen-filter-pending">0</span></button>
+                <button class="kitchen-filter" type="button" data-kitchen-filter="preparing" aria-pressed="false">Đang chế biến <span id="kitchen-filter-preparing">0</span></button>
+                <button class="kitchen-filter" type="button" data-kitchen-filter="completed" aria-pressed="false">Đã hoàn thành <span id="kitchen-filter-completed">0</span></button>
+                <button class="kitchen-filter" type="button" data-kitchen-filter="all" aria-pressed="false">Tất cả <span id="kitchen-filter-all">0</span></button>
+              </div>
+              <div class="kitchen-board-heading" hidden>
+                <div><p class="business-kicker">ORDER BOARD · HẺM HUB / TẠI MÁY</p><h2 id="active-food-orders-title">Đơn cần xử lý</h2></div>
+                <span id="active-food-order-count" class="sample-pill" aria-live="polite" aria-atomic="true">0 đơn</span>
+              </div>
+              <div id="food-order-feedback" class="inline-feedback" role="status" aria-live="polite" hidden></div>
+              <div id="active-food-orders" class="food-active-orders kitchen-board" role="region" aria-label="Đơn bếp theo trạng thái"></div>
+              <section class="kitchen-recent" aria-labelledby="kitchen-recent-title">
+                <div class="kitchen-recent__heading"><h2 id="kitchen-recent-title"><svg aria-hidden="true"><use href="#icon-check"></use></svg>Đơn đã hoàn thành gần đây</h2><button class="kitchen-recent-all" type="button" data-kitchen-filter="completed">Xem tất cả <span aria-hidden="true">→</span></button><span id="kitchen-recent-count">0 đơn</span></div>
+                <div id="kitchen-recent-orders" class="kitchen-recent__list"></div>
+              </section>
+            </section>
+            <aside id="kitchen-order-details" class="kitchen-order-details" aria-label="Chi tiết đơn hàng">
+              <div class="kitchen-detail-empty"><svg aria-hidden="true"><use href="#icon-food"></use></svg><strong>Chọn một đơn hàng</strong><span>Chi tiết món và thao tác sẽ hiện ở đây.</span></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-view business-view food-hub-page" data-view-panel="foodhub" aria-labelledby="food-hub-title" hidden>
+          <header class="business-heading">
+            <div><p class="business-kicker">HEM / FOOD HUB</p><h1 id="food-hub-title">Đơn đồ ăn &amp; Menu</h1><p>Đơn mới từ máy trạm được cập nhật trực tiếp. Xác nhận đơn trước khi bếp chuẩn bị.</p></div>
+            <span class="business-live"><span aria-hidden="true"></span> Cập nhật đơn trực tiếp</span>
+          </header>
+          <div id="food-hub-feedback" class="inline-feedback" role="status" aria-live="polite" hidden></div>
+          <div class="food-hub-layout">
+            <section class="food-hub-panel" aria-labelledby="food-hub-orders-title">
+              <div class="food-hub-panel__heading">
+                <div><p class="business-kicker">ĐANG CHỜ XỬ LÝ</p><h2 id="food-hub-orders-title">Đơn đến quầy</h2></div>
+                <span id="food-hub-order-count" class="sample-pill" aria-live="polite">0 đơn</span>
+              </div>
+              <div id="food-hub-orders" class="food-hub-orders" aria-live="polite"></div>
+            </section>
+            <section class="food-hub-panel" aria-labelledby="food-hub-menu-title">
+              <div class="food-hub-panel__heading">
+                <div><p class="business-kicker">DANH MỤC ĐANG BÁN</p><h2 id="food-hub-menu-title">Menu quầy</h2></div>
+                <div class="food-hub-menu-actions">
+                  <button id="food-hub-menu-refresh" class="business-button" type="button">Làm mới</button>
+                  <button id="food-hub-menu-add" class="business-button business-button--primary" type="button">Thêm món</button>
+                </div>
+              </div>
+              <p class="food-hub-menu-hint">Bật/tắt món tại đây. Thêm, sửa chi tiết hoặc xóa món trong mục Sản phẩm &amp; dịch vụ.</p>
+              <div id="food-hub-menu" class="food-hub-menu" aria-live="polite"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view reconcile-page" data-view-panel="reconcile" aria-labelledby="food-payment-requests-title" hidden>
+          <div class="food-orders-section business-food-orders kitchen-orders kitchen-reconcile">
+            <div class="kitchen-reconcile__banner">
+              <div class="kitchen-reconcile__title">
+                <span class="kitchen-reconcile__icon" aria-hidden="true">🧾</span>
+                <div>
+                  <h2 id="food-payment-requests-title">Đối soát thanh toán</h2>
+                  <p class="kitchen-reconcile__sub">Theo dõi và xác nhận các giao dịch thanh toán từ Hẻm Hub</p>
+                </div>
+              </div>
+              <div class="kitchen-reconcile__kpis">
+                <div class="kitchen-reconcile__kpi">
+                  <span class="kpi-dot is-warn" aria-hidden="true">⏱</span>
+                  <div><small>Chờ xác nhận</small><strong id="food-payment-request-count">0</strong></div>
+                </div>
+                <div class="kitchen-reconcile__kpi">
+                  <span class="kpi-dot is-good" aria-hidden="true">✓</span>
+                  <div><small>Khách đã báo</small><strong id="reconcile-kpi-reported">0</strong></div>
+                </div>
+                <div class="kitchen-reconcile__kpi">
+                  <span class="kpi-dot is-purple" aria-hidden="true">₫</span>
+                  <div><small>Tổng tiền chờ xác nhận</small><strong id="reconcile-kpi-amount">0đ</strong></div>
+                </div>
+                <div class="kitchen-reconcile__kpi">
+                  <span class="kpi-dot is-bad" aria-hidden="true">💳</span>
+                  <div><small>Chuyển khoản QR</small><strong id="reconcile-kpi-transfer">0</strong></div>
+                </div>
+              </div>
+            </div>
+            <div id="food-payment-requests" class="reconcile-host" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="page-view business-view inventory-page" data-view-panel="inventory" aria-labelledby="inventory-title" hidden>
+          <header class="inventory-page-header">
+            <div class="inventory-title-group">
+              <span class="inventory-title-icon" aria-hidden="true"><svg><use href="#icon-box"></use></svg></span>
+              <div>
+                <h1 id="inventory-title">Kho</h1>
+                <p>Quản lý tồn kho nguyên liệu và sản phẩm</p>
+              </div>
+            </div>
+            <div class="inventory-header-actions">
+              <button id="inventory-toggle-manage" class="inventory-secondary-button" type="button">Thêm / Kiểm kê</button>
+              <button id="inventory-open-import" class="inventory-add-button" type="button">
+                <svg aria-hidden="true"><use href="#icon-plus"></use></svg>
+                <span>Nhập kho</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="inventory-body">
+            <div class="inventory-kpi-grid" aria-live="polite">
+              <article class="inventory-kpi-card">
+                <div class="inventory-kpi-icon is-purple" aria-hidden="true"><svg><use href="#icon-box"></use></svg></div>
+                <div class="inventory-kpi-content">
+                  <span class="inventory-kpi-label">Tổng sản phẩm</span>
+                  <div class="inventory-kpi-value-row">
+                    <strong id="inventory-kpi-total">0</strong>
+                    <span id="inventory-kpi-total-sub" class="inventory-kpi-sub is-good">+0 theo dõi</span>
+                  </div>
+                </div>
+              </article>
+              <article class="inventory-kpi-card">
+                <div class="inventory-kpi-icon is-warn" aria-hidden="true">⚠</div>
+                <div class="inventory-kpi-content">
+                  <span class="inventory-kpi-label">Sắp hết hàng</span>
+                  <div class="inventory-kpi-value-row">
+                    <strong id="inventory-kpi-low" class="is-danger">0</strong>
+                    <button id="inventory-kpi-low-btn" class="inventory-kpi-link" type="button">Xem chi tiết &rsaquo;</button>
+                  </div>
+                </div>
+              </article>
+              <article class="inventory-kpi-card">
+                <div class="inventory-kpi-icon is-indigo" aria-hidden="true"><svg><use href="#icon-chart"></use></svg></div>
+                <div class="inventory-kpi-content">
+                  <span class="inventory-kpi-label">Tổng tồn kho</span>
+                  <div class="inventory-kpi-value-row">
+                    <strong id="inventory-kpi-stock">0</strong>
+                    <span class="inventory-kpi-sub">đơn vị</span>
+                  </div>
+                </div>
+              </article>
+              <article class="inventory-kpi-card">
+                <div class="inventory-kpi-icon is-gold" aria-hidden="true">₫</div>
+                <div class="inventory-kpi-content">
+                  <span class="inventory-kpi-label">Hết hàng / Cần nhập</span>
+                  <div class="inventory-kpi-value-row">
+                    <strong id="inventory-kpi-out">0</strong>
+                    <span id="inventory-kpi-out-sub" class="inventory-kpi-sub">mặt hàng</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="inventory-main-grid">
+              <div class="inventory-table-card">
+                <div class="inventory-toolbar">
+                  <label class="inventory-search-box" aria-label="Tìm kiếm sản phẩm">
+                    <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                    <input id="inventory-search" type="search" placeholder="Tìm kiếm sản phẩm...">
+                  </label>
+                  <select id="inventory-filter-category" aria-label="Lọc theo danh mục">
+                    <option value="">Tất cả danh mục</option>
+                  </select>
+                  <select id="inventory-filter-status" aria-label="Lọc theo trạng thái">
+                    <option value="">Tất cả trạng thái</option>
+                    <option value="in_stock">Còn hàng</option>
+                    <option value="low_stock">Sắp hết</option>
+                    <option value="out_of_stock">Hết hàng</option>
+                    <option value="untracked">Chưa kiểm kê</option>
+                  </select>
+                  <div class="inventory-view-toggle" role="group" aria-label="Kiểu hiển thị">
+                    <button type="button" class="inventory-view-btn" data-inv-view="grid" aria-pressed="false" title="Dạng lưới"><svg aria-hidden="true"><use href="#icon-grid"></use></svg></button>
+                    <button type="button" class="inventory-view-btn is-active" data-inv-view="list" aria-pressed="true" title="Dạng danh sách"><svg aria-hidden="true"><use href="#icon-list"></use></svg></button>
+                  </div>
+                </div>
+
+                <div id="inventory-items-list" class="inventory-table-wrap"></div>
+
+                <div class="inventory-pagination">
+                  <span id="inventory-item-count" class="inventory-pagination-info">Hiển thị 0 / 0 sản phẩm</span>
+                  <div id="inventory-pagination-controls" class="inventory-pagination-controls"></div>
+                </div>
+              </div>
+
+              <aside class="inventory-sidebar">
+                <form id="inventory-quick-import-form" class="inventory-side-card">
+                  <div class="inventory-side-header">
+                    <div class="inventory-side-title">
+                      <span class="inventory-side-icon" aria-hidden="true"><svg><use href="#icon-box"></use></svg></span>
+                      <div>
+                        <h2>Nhập kho nhanh</h2>
+                        <p>Thêm số lượng tồn kho cho sản phẩm</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div id="inventory-quick-preview" class="inventory-quick-preview">
+                    <div class="inventory-quick-avatar" aria-hidden="true">📦</div>
+                    <div>
+                      <strong id="inventory-quick-name">Chọn sản phẩm</strong>
+                      <span id="inventory-quick-cat">Nhấn "+ Nhập" ở bảng bên trái</span>
+                    </div>
+                  </div>
+                  <input id="inventory-quick-item-id" type="hidden">
+                  <div class="inventory-quick-fields">
+                    <div>
+                      <label for="inventory-quick-qty">Số lượng nhập</label>
+                      <input id="inventory-quick-qty" type="number" min="0.01" step="any" value="10" required>
+                    </div>
+                    <div>
+                      <label for="inventory-quick-unit">Đơn vị</label>
+                      <select id="inventory-quick-unit" required></select>
+                    </div>
+                  </div>
+                  <div class="inventory-quick-calc">
+                    <div class="inventory-quick-calc-icon" aria-hidden="true">i</div>
+                    <div>
+                      <div>Tồn kho hiện tại: <strong id="inventory-quick-current">0</strong></div>
+                      <div>Sau khi nhập: <strong id="inventory-quick-after" class="is-good">0</strong></div>
+                    </div>
+                  </div>
+                  <button class="inventory-quick-submit" type="submit">Xác nhận nhập kho</button>
+                  <p id="inventory-quick-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+
+                <section class="inventory-side-card inventory-quick-stats" aria-label="Thống kê nhanh">
+                  <div class="inventory-side-title">
+                    <span class="inventory-side-icon" aria-hidden="true"><svg><use href="#icon-chart"></use></svg></span>
+                    <h2>Thống kê nhanh</h2>
+                  </div>
+                  <dl class="inventory-stats-list">
+                    <div>
+                      <dt>Nhập kho hôm nay</dt>
+                      <dd id="inventory-stat-in-today" class="is-good">+0</dd>
+                    </div>
+                    <div>
+                      <dt>Xuất kho hôm nay</dt>
+                      <dd id="inventory-stat-out-today" class="is-danger">-0</dd>
+                    </div>
+                    <div>
+                      <dt>Tồn kho thấp (&lt; 5)</dt>
+                      <dd id="inventory-stat-low" class="is-warn">0 ⚠</dd>
+                    </div>
+                  </dl>
+                </section>
+              </aside>
+            </div>
+
+            <div id="inventory-manage-drawer" class="inventory-manage-drawer" role="dialog" aria-modal="true" aria-labelledby="inventory-modal-title" hidden>
+              <div class="inventory-modal-dialog">
+                <div class="inventory-modal-header">
+                  <div>
+                    <h2 id="inventory-modal-title">Quản lý danh mục &amp; Kiểm kê kho</h2>
+                    <p>Thêm mặt hàng, lập phiếu nhập nhiều dòng, kiểm kê và xem sổ kho</p>
+                  </div>
+                  <button id="inventory-close-manage" class="inventory-modal-close" type="button" aria-label="Đóng">&times;</button>
+                </div>
+                <div id="inventory-alerts" class="inventory-alerts" aria-live="polite"></div>
+              <div class="inventory-workspace">
+                <form id="inventory-item-form" class="business-form">
+                  <input id="inventory-item-id" type="hidden">
+                  <div class="business-panel-heading"><div><p class="business-kicker">DANH MỤC KHO</p><h2 id="inventory-form-title">Thêm mặt hàng</h2></div></div>
+                  <label for="inventory-name">Tên mặt hàng</label><input id="inventory-name" name="name" required maxlength="80">
+                  <div class="business-form-grid">
+                    <div><label for="inventory-category">Nhóm</label><input id="inventory-category" name="category" maxlength="60"></div>
+                    <div><label for="inventory-base-unit">Đơn vị gốc</label><input id="inventory-base-unit" name="baseUnit" required maxlength="24" placeholder="lon, gói, gram..."></div>
+                  </div>
+                  <label for="inventory-low-stock">Cảnh báo khi còn (đơn vị gốc)</label><input id="inventory-low-stock" name="lowStockAt" type="number" min="0" step="any" value="0" required>
+                  <label for="inventory-units">Quy cách nhập</label>
+                  <input id="inventory-units" name="units" required placeholder="lốc=6, thùng=24">
+                  <small>Nhập tên đơn vị và số lượng đơn vị gốc, phân cách bằng dấu phẩy. Ví dụ: lốc=6, thùng=24.</small>
+                  <div class="business-form-actions"><button class="business-button business-button--primary" type="submit">Lưu mặt hàng</button><button id="inventory-item-reset" class="business-button" type="button" hidden>Hủy sửa</button></div>
+                  <p id="inventory-item-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+
+                <form id="inventory-receipt-form" class="business-form">
+                  <div class="business-panel-heading"><div><p class="business-kicker">NHẬN HÀNG</p><h2>Phiếu nhập kho</h2></div></div>
+                  <div id="inventory-receipt-lines" class="inventory-receipt-lines"></div>
+                  <button id="inventory-add-receipt-line" class="business-button" type="button">Thêm dòng hàng</button>
+                  <label for="inventory-receipt-note">Ghi chú phiếu</label><input id="inventory-receipt-note" maxlength="300" placeholder="Nhà cung cấp hoặc ghi chú">
+                  <button class="business-button business-button--primary" type="submit">Ghi nhận phiếu nhập</button>
+                  <p id="inventory-receipt-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+
+                <form id="inventory-count-form" class="business-form inventory-count-form">
+                  <div class="business-panel-heading"><div><p class="business-kicker">ĐỐI CHIẾU THỰC TẾ</p><h2>Kiểm kê / điều chỉnh</h2></div></div>
+                  <label for="inventory-count-item">Mặt hàng</label><select id="inventory-count-item" required></select>
+                  <label for="inventory-count-quantity">Số lượng thực đếm</label><input id="inventory-count-quantity" type="number" min="0" step="any" required>
+                  <label for="inventory-count-note">Lý do / ghi chú</label><input id="inventory-count-note" maxlength="300" placeholder="Kiểm kê đầu ca">
+                  <button class="business-button business-button--primary" type="submit">Lưu số đếm</button>
+                  <p id="inventory-count-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+                </form>
+              </div>
+              <section class="business-table-section" aria-labelledby="inventory-ledger-title"><div class="business-section-heading"><div><p class="business-kicker">LỊCH SỬ KHÔNG XÓA</p><h2 id="inventory-ledger-title">Sổ kho</h2></div></div><div id="inventory-ledger" class="business-table-wrap"></div></section>
+              <section class="business-table-section" aria-labelledby="inventory-receipts-title"><div class="business-section-heading"><div><p class="business-kicker">LỊCH SỬ NHẬN HÀNG</p><h2 id="inventory-receipts-title">Phiếu nhập</h2></div></div><div id="inventory-receipts" class="business-table-wrap"></div></section>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page-view business-view services-page" data-view-panel="services" aria-labelledby="services-title" hidden>
+          <header class="services-page-header">
+            <div class="services-title-group">
+              <span class="services-title-icon" aria-hidden="true"><svg><use href="#icon-tag"></use></svg></span>
+              <div><h1 id="services-title">Sản phẩm &amp; dịch vụ</h1><p>Quản lý thực đơn, dịch vụ và kho hàng</p></div>
+            </div>
+            <div class="services-header-actions">
+              <a class="services-hub-link" href="/hub" target="_blank" rel="noreferrer">Mở HẺM HUB</a>
+              <button id="service-add-product" class="services-add-button" type="button"><svg aria-hidden="true"><use href="#icon-plus"></use></svg><span>Thêm sản phẩm</span></button>
+            </div>
+          </header>
+
+          <div class="services-tabs" role="group" aria-label="Lọc loại catalog">
+            <button type="button" class="services-tab is-active" data-catalog-tab="products" aria-pressed="true"><svg aria-hidden="true"><use href="#icon-box"></use></svg><span>Sản phẩm</span><span id="service-products-count" class="services-tab-count">0</span></button>
+            <button type="button" class="services-tab" data-catalog-tab="services" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-cpu"></use></svg><span>Dịch vụ</span><span id="service-services-count" class="services-tab-count">0</span></button>
+            <button type="button" class="services-tab" data-catalog-tab="categories" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-grid"></use></svg><span>Danh mục</span></button>
+          </div>
+
+          <div class="services-workspace">
+            <aside class="services-sidebar" aria-label="Danh mục sản phẩm">
+              <div class="services-category-panel">
+                <div class="services-sidebar-heading">
+                  <h2><svg aria-hidden="true"><use href="#icon-grid"></use></svg>Danh mục</h2>
+                  <button id="service-add-in-category" type="button" aria-label="Thêm sản phẩm vào danh mục đang chọn" title="Thêm sản phẩm"><svg aria-hidden="true"><use href="#icon-plus"></use></svg></button>
+                </div>
+                <div id="service-category-list" class="services-category-list" role="group" aria-label="Lọc theo danh mục"></div>
+              </div>
+              <div id="service-catalog-note" class="services-catalog-note"></div>
+            </aside>
+
+            <section class="services-catalog" aria-labelledby="service-catalog-title">
+              <div class="services-toolbar">
+                <label class="services-search">
+                  <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                  <span class="sr-only">Tìm kiếm sản phẩm và dịch vụ</span>
+                  <input id="service-search" type="search" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+                </label>
+                <label class="sr-only" for="service-status-filter">Lọc theo trạng thái</label>
+                <select id="service-status-filter" aria-label="Lọc theo trạng thái">
+                  <option value="all">Tất cả trạng thái</option>
+                  <option value="enabled">Đang bán</option>
+                  <option value="disabled">Ngừng bán</option>
+                  <option value="unavailable">Thiếu hàng</option>
+                  <option value="archived">Đã lưu trữ</option>
+                </select>
+                <label class="sr-only" for="service-price-filter">Lọc theo giá</label>
+                <select id="service-price-filter" aria-label="Lọc theo giá">
+                  <option value="all">Giá: Tất cả</option>
+                  <option value="under-10000">Dưới 10.000đ</option>
+                  <option value="10000-30000">10.000đ – 30.000đ</option>
+                  <option value="30000-100000">30.000đ – 100.000đ</option>
+                  <option value="over-100000">Trên 100.000đ</option>
+                </select>
+                <div class="services-view-toggle" role="group" aria-label="Kiểu hiển thị">
+                  <button type="button" class="is-active" data-catalog-view="grid" aria-pressed="true" aria-label="Hiển thị dạng lưới" title="Dạng lưới"><svg aria-hidden="true"><use href="#icon-grid"></use></svg></button>
+                  <button type="button" data-catalog-view="list" aria-pressed="false" aria-label="Hiển thị dạng danh sách" title="Dạng danh sách"><svg aria-hidden="true"><use href="#icon-list"></use></svg></button>
+                </div>
+              </div>
+              <div class="services-catalog-heading">
+                <div><h2 id="service-catalog-title">Tất cả sản phẩm</h2>                <span id="service-item-count" role="status" aria-live="polite">Đang tải...</span></div>
+                <p id="service-catalog-hint">Chọn một sản phẩm để xem thông tin và thao tác.</p>
+              </div>
+              <div id="service-items-list" class="services-product-grid"></div>
+            </section>
+
+            <aside id="service-product-detail" class="service-product-detail" aria-label="Chi tiết sản phẩm"></aside>
+          </div>
+          <p id="service-product-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+
+          <dialog id="service-product-dialog" class="service-product-dialog" aria-labelledby="service-form-title">
+            <form id="service-product-form" class="business-form">
+              <input id="service-product-id" type="hidden">
+              <div class="service-dialog-heading">
+                <div><p class="business-kicker">CATALOG DÙNG CHUNG</p><h2 id="service-form-title">Thêm sản phẩm / dịch vụ</h2><p>Thông tin này sẽ dùng chung trên POS và HẺM HUB.</p></div>
+                <button id="service-product-close" class="service-dialog-close" type="button" aria-label="Đóng biểu mẫu"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button>
+              </div>
+              <label for="service-name">Tên hiển thị</label><input id="service-name" required maxlength="80">
+              <div class="business-form-grid">
+                <div><label for="service-category">Nhóm hiển thị</label><input id="service-category" required maxlength="60" placeholder="Mì, Đồ uống, Tiện ích..."></div>
+                <div><label for="service-type">Loại</label><select id="service-type"><option value="food">Món ăn</option><option value="drink">Thức uống</option><option value="retail">Hàng bán lẻ</option><option value="service">Dịch vụ</option></select></div>
+              </div>
+              <div class="business-form-grid">
+                <div><label for="service-price">Giá bán (đ)</label><input id="service-price" type="number" min="0" step="1" required></div>
+                <div><label for="service-icon">Ký hiệu</label><input id="service-icon" maxlength="12" placeholder="Ký hiệu tùy chọn"></div>
+              </div>
+              <label for="service-description">Mô tả</label><textarea id="service-description" rows="2" maxlength="180"></textarea>
+              <div class="service-image-field">
+                <div id="service-image-preview" class="service-image-preview" aria-live="polite"><span>Chưa chọn ảnh</span></div>
+                <div class="service-image-controls">
+                  <label for="service-image-input">Ảnh sản phẩm / dịch vụ</label>
+                  <input id="service-image-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif" aria-describedby="service-image-help">
+                  <small id="service-image-help">JPG, PNG, WebP hoặc GIF · tối đa 5 MB.</small>
+                  <button id="service-image-remove" class="business-row-button is-danger" type="button" hidden>Gỡ ảnh</button>
+                </div>
+              </div>
+              <label class="business-check"><input id="service-enabled" type="checkbox" checked><span>Đang bán và hiển thị trên HẺM HUB</span></label>
+              <div class="business-section-heading business-recipe-heading"><div><p class="business-kicker">CÔNG THỨC</p><h3>Nguyên liệu tiêu hao</h3></div><button id="service-add-recipe-line" class="business-button" type="button">Thêm nguyên liệu</button></div>
+              <div id="service-recipe-lines" class="service-recipe-lines"></div>
+              <small>Bỏ trống nếu không theo dõi tồn kho. Khi có công thức, đơn sẽ kiểm tra và trừ đúng lượng sau khi hoàn tất.</small>
+              <div class="business-form-actions"><button class="business-button business-button--primary" type="submit">Lưu sản phẩm</button><button id="service-product-reset" class="business-button" type="button">Hủy</button></div>
+              <p id="service-product-form-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+            </form>
+          </dialog>
+        </section>
+
+        <section class="page-view" data-view-panel="chat" aria-labelledby="chat-title" hidden>
+          <div class="secondary-heading">
+            <div><p class="eyebrow">Hỗ trợ trực tuyến</p><h1 id="chat-title">Tin nhắn khách</h1><p>Tiếp nhận và trả lời tin nhắn ngay trong bảng điều khiển.</p></div>
+            <span class="secondary-badge"><span class="live-dot"></span> Hộp thư trực tiếp</span>
+          </div>
+          <div class="chat-workspace">
+            <aside class="chat-inbox" aria-label="Danh sách khách chat">
+              <div class="chat-inbox__heading"><strong>Hộp thư</strong><span id="client-count">0</span></div>
+              <div id="client-list" class="client-list"></div>
+            </aside>
+            <section class="chat-area" aria-label="Cuộc trò chuyện">
+              <div class="chat-empty-heading"><span class="eyebrow">TIN NHẮN TRỰC TIẾP</span><h2>Trò chuyện với khách</h2></div>
+              <div id="chat-header" class="chat-header" hidden><div><small>Đang xem cuộc trò chuyện</small><h2 id="active-client-name">Chọn khách để trả lời</h2></div><button id="resolve-btn" class="button button--secondary" type="button">Đánh dấu đã xong</button></div>
+              <div id="messages" class="messages" aria-live="polite"><div class="empty-state"><strong>Chọn một cuộc trò chuyện</strong><span>Tin nhắn mới sẽ xuất hiện trong hộp thư.</span></div></div>
+              <form id="reply-form" class="reply-form"><label class="sr-only" for="reply-input">Nội dung trả lời</label><input id="reply-input" type="text" placeholder="Viết tin nhắn cho khách..." autocomplete="off" disabled><button id="send-btn" class="button button--primary" type="submit" disabled>Gửi</button></form>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view transactions-page" data-view-panel="transactions" aria-labelledby="transactions-title" hidden>
+          <header class="transactions-header">
+            <div class="transactions-title-group">
+              <span class="transactions-title-icon" aria-hidden="true"><svg><use href="#icon-receipt"></use></svg></span>
+              <div><h1 id="transactions-title">Lịch sử giao dịch</h1><p>Theo dõi đơn hàng và doanh thu tại quán</p></div>
+            </div>
+            <div class="transactions-header-actions">
+              <label class="transactions-date-control">
+                <svg aria-hidden="true"><use href="#icon-calendar"></use></svg>
+                <span class="sr-only">Chọn ngày giao dịch</span>
+                <input id="transaction-date" type="date" aria-label="Chọn ngày giao dịch">
+              </label>
+              <button id="transaction-export" class="transactions-export" type="button"><svg aria-hidden="true"><use href="#icon-download"></use></svg><span>Xuất báo cáo</span></button>
+            </div>
+          </header>
+
+          <section class="transactions-stats" aria-label="Tổng quan doanh thu">
+            <article class="transaction-stat transaction-stat--orders">
+              <span class="transaction-stat-icon"><svg aria-hidden="true"><use href="#icon-box"></use></svg></span>
+              <div><span>Tổng đơn hàng</span><strong id="transaction-stat-count">0</strong><small>Đơn hoàn tất trong ngày</small></div>
+            </article>
+            <article class="transaction-stat transaction-stat--revenue">
+              <span class="transaction-stat-icon"><svg aria-hidden="true"><use href="#icon-wallet"></use></svg></span>
+              <div><span>Tổng doanh thu</span><strong id="transaction-stat-total">0 ₫</strong><small>Đơn đã thanh toán</small></div>
+            </article>
+            <article class="transaction-stat transaction-stat--food">
+              <span class="transaction-stat-icon"><svg aria-hidden="true"><use href="#icon-food"></use></svg></span>
+              <div><span>Doanh thu đồ ăn</span><strong id="transaction-stat-food">0 ₫</strong><small>Đồ ăn và combo</small></div>
+            </article>
+            <article class="transaction-stat transaction-stat--drinks">
+              <span class="transaction-stat-icon"><svg aria-hidden="true"><use href="#icon-drink"></use></svg></span>
+              <div><span>Doanh thu nước uống</span><strong id="transaction-stat-drinks">0 ₫</strong><small>Theo ngày đang chọn</small></div>
+            </article>
+          </section>
+
+          <div class="transactions-toolbar">
+            <div id="transaction-category-filters" class="transaction-category-filters" role="group" aria-label="Lọc theo loại sản phẩm">
+              <button type="button" class="transaction-category is-active" data-transaction-category="all" aria-pressed="true">Tất cả</button>
+              <button type="button" class="transaction-category" data-transaction-category="food" aria-pressed="false">Đồ ăn</button>
+              <button type="button" class="transaction-category" data-transaction-category="drink" aria-pressed="false">Thức uống</button>
+              <button type="button" class="transaction-category" data-transaction-category="service" aria-pressed="false">Dịch vụ</button>
+              <button type="button" class="transaction-category" data-transaction-category="combo" aria-pressed="false">Combo</button>
+            </div>
+            <div class="transactions-filters">
+              <label class="transaction-select"><span class="sr-only">Lọc theo máy</span><select id="transaction-pc-filter" aria-label="Lọc theo máy"><option value="all">Tất cả PC</option><option value="counter">Tại quầy</option></select></label>
+              <label class="transaction-select"><span class="sr-only">Lọc theo phương thức thanh toán</span><select id="transaction-payment-filter" aria-label="Lọc theo phương thức thanh toán"><option value="all">Tất cả phương thức</option><option value="cash">Tiền mặt</option><option value="transfer">Chuyển khoản</option><option value="other">Khác</option><option value="unknown">Chưa ghi nhận</option></select></label>
+              <label class="transaction-search"><svg aria-hidden="true"><use href="#icon-search"></use></svg><span class="sr-only">Tìm giao dịch</span><input id="transaction-search" type="search" placeholder="Tìm mã đơn, món, PC..." autocomplete="off"></label>
+            </div>
+          </div>
+
+          <div class="transactions-workspace">
+            <section class="transactions-table-panel" aria-label="Danh sách giao dịch">
+              <div class="transactions-table-scroll">
+                <table class="transactions-table">
+                  <thead><tr><th>Thời gian</th><th>Mã đơn</th><th>PC</th><th>Món đã đặt</th><th>Tổng tiền</th><th>Thanh toán</th><th>Trạng thái</th><th><span class="sr-only">Thao tác</span></th></tr></thead>
+                  <tbody id="transaction-table"></tbody>
+                </table>
+              </div>
+              <footer class="transactions-pagination">
+                <div class="transaction-page-controls">
+                  <button type="button" id="transaction-page-prev" aria-label="Trang trước" disabled><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+                  <div id="transaction-pagination" aria-label="Trang giao dịch"></div>
+                  <button type="button" id="transaction-page-next" aria-label="Trang sau" disabled><svg aria-hidden="true"><use href="#icon-chevron"></use></svg></button>
+                </div>
+                <span id="transaction-page-label" aria-live="polite">Hiển thị 0 đơn</span>
+              </footer>
+            </section>
+            <aside id="transaction-details" class="transaction-details" aria-label="Chi tiết đơn hàng">
+              <div id="transaction-detail-content" class="transaction-detail-content"></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-view shift-page" data-view-panel="shift" aria-labelledby="shift-title" hidden>
+          <header class="shift-toolbar">
+            <div class="shift-toolbar__left">
+              <h1 id="shift-title" class="sr-only">Báo cáo ca</h1>
+              <span class="shift-date-pill">📅 Hôm nay · Ca hiện tại</span>
+              <div class="shift-range-pills" aria-label="Khoảng thời gian">
+                <span class="is-active">Ca này</span>
+                <span>Trực tiếp</span>
+              </div>
+            </div>
+            <div class="shift-header-actions">
+              <button class="shift-export-btn" type="button" onclick="window.print()">↓ Xuất báo cáo</button>
+            </div>
+          </header>
+
+          <div class="shift-kpi-grid">
+            <article class="shift-kpi-card">
+              <div class="shift-kpi-icon is-purple" aria-hidden="true">₫</div>
+              <div>
+                <span class="shift-kpi-label">Tổng doanh thu F&amp;B</span>
+                <strong id="report-food-total" class="mono">0đ</strong>
+                <small>Tất cả đơn hoàn tất</small>
+              </div>
+            </article>
+            <article class="shift-kpi-card">
+              <div class="shift-kpi-icon is-violet" aria-hidden="true"><svg><use href="#icon-chart"></use></svg></div>
+              <div>
+                <span class="shift-kpi-label">Doanh thu F&amp;B · ca này</span>
+                <strong id="report-food-shift-total" class="mono">0đ</strong>
+                <small id="report-food-shift-label">Ca hiện tại</small>
+              </div>
+            </article>
+            <article class="shift-kpi-card">
+              <div class="shift-kpi-icon is-indigo" aria-hidden="true"><svg><use href="#icon-cart"></use></svg></div>
+              <div>
+                <span class="shift-kpi-label">Tổng đơn hàng · ca này</span>
+                <strong id="report-food-orders" class="mono">0</strong>
+                <small>Đã chuyển lịch sử</small>
+              </div>
+            </article>
+            <article class="shift-kpi-card">
+              <div class="shift-kpi-icon is-pink" aria-hidden="true"><svg><use href="#icon-box"></use></svg></div>
+              <div>
+                <span class="shift-kpi-label">Món đã bán · ca này</span>
+                <strong id="report-food-quantity" class="mono">0</strong>
+                <small>Số phần / món</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="shift-3col-grid">
+            <section class="shift-panel shift-chart-panel" aria-label="Doanh thu theo thời gian">
+              <div class="shift-panel-head">
+                <h2>📈 Doanh thu theo thời gian</h2>
+                <div class="shift-chart-tabs" role="group" aria-label="Chế độ biểu đồ">
+                  <span class="is-active">Doanh thu</span>
+                  <span>Đơn hàng</span>
+                </div>
+              </div>
+              <div class="shift-area-chart" aria-hidden="true">
+                <svg viewBox="0 0 600 180" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="shiftAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.52" />
+                      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.02" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,150 C90,120 150,90 240,95 C330,100 410,45 500,35 C550,30 580,55 600,60 L600,180 L0,180 Z" fill="url(#shiftAreaGrad)" />
+                  <path d="M0,150 C90,120 150,90 240,95 C330,100 410,45 500,35 C550,30 580,55 600,60" fill="none" stroke="#c084fc" stroke-width="3" />
+                  <circle cx="500" cy="35" r="5" fill="#fff" stroke="#a855f7" stroke-width="3" />
+                </svg>
+                <div class="shift-chart-axis">
+                  <span>08:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span><span>18:00</span><span>20:00</span><span>22:00</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="shift-panel shift-management" aria-labelledby="shift-management-title">
+              <div class="shift-panel-head">
+                <h2 id="shift-management-title">🕒 Chi tiết ca làm việc</h2>
+                <span id="shift-state-badge" class="shift-state-badge">Đang tải</span>
+              </div>
+              <div id="shift-current-status" class="shift-current-status" role="status" aria-live="polite">Đang tải trạng thái ca...</div>
+              <form id="shift-receive-form" class="shift-action-form" hidden>
+                <div><h3>Nhận ca</h3><p>Ghi số tiền thực nhận trong két trước khi bắt đầu.</p></div>
+                <label for="shift-opening-cash">Tiền đầu ca (đ)</label><input id="shift-opening-cash" name="openingCash" type="number" min="0" max="1000000000" step="1000" required>
+                <label for="shift-opening-note">Ghi chú nhận ca</label><input id="shift-opening-note" name="note" type="text" maxlength="300" placeholder="Tình trạng két hoặc lưu ý">
+                <button class="business-button business-button--primary" type="submit">Xác nhận nhận ca</button>
+              </form>
+              <div class="shift-action-grid">
+                <form id="shift-handover-form" class="shift-action-form" hidden>
+                  <div><h3>Bàn giao ca</h3><p>Chốt tiền trong két và ghi người nhận ca tiếp theo.</p></div>
+                  <label for="shift-handover-cash">Tiền thực đếm (đ)</label><input id="shift-handover-cash" name="closingCash" type="number" min="0" max="1000000000" step="1000" required>
+                  <label for="shift-handover-to">Bàn giao cho</label><input id="shift-handover-to" name="handedOverTo" type="text" maxlength="80" required placeholder="Tên nhân viên nhận">
+                  <label for="shift-handover-note">Ghi chú bàn giao</label><input id="shift-handover-note" name="note" type="text" maxlength="300">
+                  <button class="business-button business-button--primary" type="submit">Xác nhận bàn giao</button>
+                </form>
+                <form id="shift-close-form" class="shift-action-form" hidden>
+                  <div><h3>Kết ca</h3><p>Đóng ca và đối chiếu tiền thực đếm với số tiền hệ thống.</p></div>
+                  <label for="shift-close-cash">Tiền thực đếm (đ)</label><input id="shift-close-cash" name="closingCash" type="number" min="0" max="1000000000" step="1000" required>
+                  <label for="shift-close-note">Ghi chú kết ca</label><input id="shift-close-note" name="note" type="text" maxlength="300" placeholder="Lý do chênh lệch (nếu có)">
+                  <button class="business-button business-button--danger" type="submit">Kết thúc ca</button>
+                </form>
+              </div>
+              <p id="shift-feedback" class="business-feedback" role="status" aria-live="polite" hidden></p>
+              <div class="shift-history"><h3>Lịch sử ca gần đây</h3><div id="shift-history-list" class="shift-history-list"></div></div>
+            </section>
+
+            <section class="shift-panel" aria-label="Hoạt động máy">
+              <div class="shift-panel-head">
+                <h2>⚙ Trạng thái máy</h2>
+              </div>
+              <div class="shift-donut-wrap">
+                <div class="shift-donut-ring"><span>Trực tiếp</span></div>
+              </div>
+              <div class="shift-machine-stats">
+                <div class="shift-machine-row"><span><i class="dot is-good"></i> Máy đang hoạt động</span><strong id="report-occupied" class="mono is-good">0</strong></div>
+                <div class="shift-machine-row"><span><i class="dot is-purple"></i> Máy còn trống</span><strong id="report-available" class="mono">0</strong></div>
+                <div class="shift-machine-row"><span><i class="dot is-warn"></i> Yêu cầu đặt máy</span><strong id="report-bookings" class="mono is-warn">0</strong></div>
+                <div class="shift-machine-row"><span><i class="dot is-bad"></i> Đang bảo trì</span><strong id="report-maintenance" class="mono is-bad">0</strong></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="shift-panel shift-orders-panel" aria-labelledby="food-sales-orders-title">
+            <div class="shift-panel-head shift-orders-head">
+              <div class="shift-orders-title">
+                <span class="shift-orders-icon" aria-hidden="true">☰</span>
+                <h2 id="food-sales-orders-title">Đơn hàng đã xử lý</h2>
+                <span id="food-report-order-count" class="sample-pill">0 đơn</span>
+              </div>
+              <div class="shift-orders-tools">
+                <label class="shift-orders-search">
+                  <span class="sr-only">Tìm kiếm đơn hàng</span>
+                  <input id="shift-orders-search" type="search" placeholder="Tìm kiếm đơn hàng...">
+                </label>
+                <select id="shift-orders-filter" class="shift-orders-filter" aria-label="Lọc trạng thái đơn">
+                  <option value="">Tất cả trạng thái</option>
+                  <option value="completed">Hoàn tất</option>
+                  <option value="cancelled">Đã hủy</option>
+                  <option value="refunded">Hoàn tiền</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="shift-orders-table">
+                <thead><tr><th>Order</th><th>Máy</th><th>Mã đối soát</th><th>Gồm các món</th><th>Nhân viên</th><th>Hoàn tất lúc</th><th>Tổng</th><th>Trạng thái</th></tr></thead>
+                <tbody id="food-sales-orders"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="shift-panel" aria-labelledby="food-sales-breakdown-title">
+            <div class="shift-panel-head">
+              <h2 id="food-sales-breakdown-title">🍜 Số lượng theo món · ca này</h2>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Món</th><th>Số lượng</th><th>Thành tiền</th></tr></thead>
+                <tbody id="food-sales-breakdown"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="report-note"><svg aria-hidden="true"><use href="#icon-alert"></use></svg><span>Báo cáo doanh thu F&amp;B được lưu từ các order thu ngân đánh dấu hoàn tất. Doanh thu chơi máy và giao dịch nạp giờ chưa kết nối hệ thống thành viên.</span></div>
+        </section>
+
+        <section class="page-view" data-view-panel="settings" aria-labelledby="settings-title" hidden>
+          <div class="secondary-heading"><div><p class="eyebrow">Tùy chỉnh bàn thu ngân</p><h1 id="settings-title">Cài đặt</h1><p>Trạng thái kết nối và thông báo cho máy trạm.</p></div></div>
+          <div class="settings-card">
+            <div class="settings-row"><div class="settings-icon"><svg aria-hidden="true"><use href="#icon-monitor"></use></svg></div><div><strong>Kết nối máy chủ</strong><small id="settings-connection">Đang kiểm tra kết nối realtime.</small></div><span id="settings-status" class="secondary-badge">Đang kết nối</span></div>
+            <div class="settings-row"><div class="settings-icon"><svg aria-hidden="true"><use href="#icon-sound"></use></svg></div><div><strong>Âm báo đặt máy</strong><small>Phát âm báo khi có yêu cầu mới.</small></div><button id="sound-toggle" class="toggle-button" type="button" aria-pressed="true"><span></span><span class="sr-only">Bật hoặc tắt âm báo</span></button></div>
+            <div class="settings-row"><div class="settings-icon"><svg aria-hidden="true"><use href="#icon-lock"></use></svg></div><div><strong>Quyền quản lý máy</strong><small id="settings-auth">Đang xác thực phiên đăng nhập.</small></div><span class="settings-badge">Phiên thu ngân</span></div>
+            <div class="settings-footnote">Trạng thái máy và danh sách hội viên được đồng bộ từ backend. Thông tin liên hệ và số dư chỉ hiển thị trong phiên thu ngân đã đăng nhập; cập nhật hội viên tại hệ thống FNet.</div>
+          </div>
+
+          <section class="voice-alert-panel" aria-labelledby="voice-alert-title">
+            <header class="voice-alert-head">
+              <div class="voice-alert-title-group">
+                <span class="voice-alert-icon" aria-hidden="true">🔊</span>
+                <div>
+                  <h2 id="voice-alert-title">Voice Alert System · Hẻm POS</h2>
+                  <p>Thông báo giọng nói tự động (Text-to-Speech) theo thiết bị, có hàng đợi và chống đọc trùng</p>
+                </div>
+              </div>
+              <div class="voice-alert-head-actions">
+                <span id="voice-queue-badge" class="voice-queue-badge">Hàng đợi: 0</span>
+                <label class="voice-master-switch">
+                  <input id="voice-enabled" type="checkbox" checked>
+                  <span>Bật Voice Alert</span>
+                </label>
+              </div>
+            </header>
+
+            <div class="voice-alert-grid">
+              <div class="voice-card">
+                <h3>1. Vai trò thiết bị</h3>
+                <p class="voice-card-desc">Chọn khu vực đặt máy để chỉ đọc đúng loại thông báo cần thiết.</p>
+                <div class="voice-role-group" role="radiogroup" aria-label="Vai trò thiết bị">
+                  <label class="voice-role-option">
+                    <input type="radio" name="voice-role" value="cashier" checked>
+                    <span><strong>Thu ngân</strong><small>Đối soát, thanh toán, hủy đơn, hỗ trợ khách</small></span>
+                  </label>
+                  <label class="voice-role-option">
+                    <input type="radio" name="voice-role" value="kitchen">
+                    <span><strong>Nhà bếp</strong><small>Đọc tên máy, tên món &amp; số lượng khi có đơn mới</small></span>
+                  </label>
+                  <label class="voice-role-option">
+                    <input type="radio" name="voice-role" value="manager">
+                    <span><strong>Quản lý</strong><small>Đọc toàn bộ thông báo hệ thống</small></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="voice-card">
+                <h3>2. Giọng đọc &amp; Âm lượng</h3>
+                <div class="voice-controls">
+                  <label>
+                    <span>Giọng đọc (ưu tiên Tiếng Việt)</span>
+                    <select id="voice-select"></select>
+                  </label>
+                  <div class="voice-sliders">
+                    <label>
+                      <span>Âm lượng: <strong id="voice-volume-label">90%</strong></span>
+                      <input id="voice-volume" type="range" min="0" max="1" step="0.05" value="0.9">
+                    </label>
+                    <label>
+                      <span>Tốc độ đọc: <strong id="voice-rate-label">1.05x</strong></span>
+                      <input id="voice-rate" type="range" min="0.8" max="1.4" step="0.05" value="1.05">
+                    </label>
+                  </div>
+                  <div class="voice-test-actions">
+                    <button id="voice-test-btn" class="voice-btn-primary" type="button">▶ Nghe thử</button>
+                    <button id="voice-repeat-btn" class="voice-btn-secondary" type="button">↻ Đọc lại gần nhất</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="voice-card voice-card--full">
+                <h3>3. Bật / tắt từng loại thông báo</h3>
+                <div class="voice-events-grid">
+                  <label class="voice-event-toggle">
+                    <input type="checkbox" data-voice-event="newOrder" checked>
+                    <span><strong>Đơn gọi món mới (Bếp)</strong><small>Đọc tên máy, tên món và số lượng</small></span>
+                  </label>
+                  <label class="voice-event-toggle">
+                    <input type="checkbox" data-voice-event="reconcile" checked>
+                    <span><strong>Giao dịch cần đối soát</strong><small>Cảnh báo khi có yêu cầu chuyển khoản / xác nhận</small></span>
+                  </label>
+                  <label class="voice-event-toggle">
+                    <input type="checkbox" data-voice-event="paymentSuccess" checked>
+                    <span><strong>Thanh toán thành công</strong><small>Xác nhận đã nhận tiền và chuyển bếp</small></span>
+                  </label>
+                  <label class="voice-event-toggle">
+                    <input type="checkbox" data-voice-event="cancelled" checked>
+                    <span><strong>Đơn bị hủy / Hoàn tiền</strong><small>Cảnh báo ngay khi có đơn hủy</small></span>
+                  </label>
+                  <label class="voice-event-toggle">
+                    <input type="checkbox" data-voice-event="support" checked>
+                    <span><strong>Khách cần hỗ trợ</strong><small>Tin nhắn / yêu cầu hỗ trợ từ máy trạm</small></span>
+                  </label>
+                </div>
+                <p id="voice-last-spoken" class="voice-last-spoken">Chưa có thông báo giọng nói nào trong phiên này.</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="/public-config.js"></script>
+  <script src="/admin.js"></script>
+  <script src="/admin-business.js"></script>
+</body>
+</html>

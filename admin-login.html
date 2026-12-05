@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0521">
+  <meta name="description" content="Đăng nhập khu vực thu ngân HEM Gaming.">
+  <title>Đăng nhập thu ngân · HEM Gaming</title>
+  <link rel="icon" type="image/x-icon" href="/hemicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin-login.css">
+</head>
+<body>
+  <div class="cyber-bg" aria-hidden="true">
+    <div class="cyber-grid"></div>
+    <div class="cyber-glow cyber-glow--left"></div>
+    <div class="cyber-glow cyber-glow--right"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="topbar-home" href="/">← Trang chủ</a>
+    <div class="status-pill">
+      <span class="status-dot" aria-hidden="true"></span>
+      <div>
+        <strong>HÈM GAMING</strong>
+        <small>Control Center</small>
+      </div>
+    </div>
+  </header>
+
+  <main class="login-shell">
+    <section class="login-hero" aria-label="Hẻm POS">
+      <div class="hero-brand">
+        <div class="pos-badge" aria-hidden="true">
+          <span class="pos-badge-top">HẺM</span>
+          <span class="pos-badge-main">POS</span>
+        </div>
+        <p class="hero-tagline">HỆ THỐNG QUẢN LÝ QUÁN NET &amp; DỊCH VỤ</p>
+      </div>
+
+      <div class="hero-features">
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">🎮</span>
+          <span>Quản lý máy hiệu quả</span>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">🍴</span>
+          <span>Bán hàng nhanh chóng</span>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">📈</span>
+          <span>Thống kê chi tiết rõ ràng</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="card-header">
+        <h1 id="login-title"><span class="chevrons" aria-hidden="true">›››</span> Đăng nhập</h1>
+        <p>Chào mừng trở lại Hẻm Gaming!</p>
+        <div class="header-accent" aria-hidden="true"></div>
+      </div>
+
+      <form id="admin-login-form" class="login-form">
+        <div class="input-group">
+          <label class="sr-only" for="username">Tên đăng nhập</label>
+          <span class="input-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>
+          </span>
+          <input id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Tên đăng nhập" required>
+        </div>
+
+        <div class="input-group">
+          <label class="sr-only" for="password">Mật khẩu</label>
+          <span class="input-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          </span>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Mật khẩu" required>
+          <button id="toggle-password" class="password-toggle" type="button" aria-label="Hiện mật khẩu" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+
+        <div class="form-row">
+          <label class="remember-check">
+            <input type="checkbox" id="remember-me" checked>
+            <span>Ghi nhớ đăng nhập</span>
+          </label>
+          <a class="forgot-link" href="/">Về trang chủ</a>
+        </div>
+
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive" hidden></p>
+
+        <button id="login-submit" class="login-submit" type="submit">
+          <span class="button-label">Đăng nhập</span>
+          <span class="button-loader" aria-hidden="true"></span>
+          <svg class="button-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bottom-bar">
+    <span>HÈM GAMING • v2.0.0</span>
+    <span class="slang">VÀO HẺM BẬT CHẤT</span>
+  </footer>
+
+  <script src="/admin-login.js" defer></script>
+</body>
+</html>

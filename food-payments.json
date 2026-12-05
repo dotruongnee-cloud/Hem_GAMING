@@ -1,0 +1,28 @@
+[
+  {
+    "id": "10210d14-173e-43bd-a1bc-a1f5fddbf738",
+    "paymentMethod": "cash",
+    "pcNumber": 17,
+    "items": [
+      {
+        "id": "mi-tron-trung",
+        "name": "Mì tôm trộn trứng",
+        "unitPrice": 20000,
+        "quantity": 1,
+        "lineTotal": 20000,
+        "recipe": []
+      }
+    ],
+    "total": 20000,
+    "createdAt": 1796499353442,
+    "expiresAt": 1796500253442,
+    "reference": "DH001",
+    "transferMemo": null,
+    "status": "cancelled",
+    "customerNotifiedAt": null,
+    "orderId": null,
+    "paidAt": null,
+    "confirmedBy": null,
+    "transactionReference": null
+  }
+]

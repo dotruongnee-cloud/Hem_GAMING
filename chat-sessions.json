@@ -1,0 +1,200 @@
+{
+  "khach_gum8fy_mwxrq2y1": {
+    "clientId": "khach_gum8fy_mwxrq2y1",
+    "name": "Khách #q2y1",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1795710595407,
+    "updatedAt": 1795764739683,
+    "messages": [
+      {
+        "id": "msg_1795710595407",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795710595407
+      },
+      {
+        "id": "msg_1795764739683",
+        "sender": "staff",
+        "text": "hi",
+        "timestamp": 1795764739683
+      }
+    ]
+  },
+  "khach_4svgd8_mwynteyl": {
+    "clientId": "khach_4svgd8_mwynteyl",
+    "name": "Khách #teyl",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1795764498961,
+    "updatedAt": 1795764498961,
+    "messages": [
+      {
+        "id": "msg_1795764498961",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795764498961
+      }
+    ]
+  },
+  "khach_5w6t76_mwyph7eb": {
+    "clientId": "khach_5w6t76_mwyph7eb",
+    "name": "Khách #h7eb",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1795767288283,
+    "updatedAt": 1795767288283,
+    "messages": [
+      {
+        "id": "msg_1795767288283",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795767288283
+      }
+    ]
+  },
+  "khach_612u9c_mwypqmiq": {
+    "clientId": "khach_612u9c_mwypqmiq",
+    "name": "Khách #qmiq",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1795767727915,
+    "updatedAt": 1795767727915,
+    "messages": [
+      {
+        "id": "msg_1795767727915",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795767727915
+      }
+    ]
+  },
+  "khach_5xq7ms_mwyiiow0": {
+    "clientId": "khach_5xq7ms_mwyiiow0",
+    "name": "Khách #iow0",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1795768338703,
+    "updatedAt": 1795768338703,
+    "messages": [
+      {
+        "id": "msg_1795768338703",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795768338703
+      }
+    ]
+  },
+  "khach_jqz8oh_mx085mij": {
+    "clientId": "khach_jqz8oh_mx085mij",
+    "name": "Khách #5mij",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1795859126965,
+    "updatedAt": 1795859126965,
+    "messages": [
+      {
+        "id": "msg_1795859126965",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795859126965
+      }
+    ]
+  },
+  "khach_i21pux_mx09rd8x": {
+    "clientId": "khach_i21pux_mx09rd8x",
+    "name": "Khách #rd8x",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1795861820884,
+    "updatedAt": 1795861820884,
+    "messages": [
+      {
+        "id": "msg_1795861820884",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795861820884
+      }
+    ]
+  },
+  "khach_otvdrm_mx0b8mfr": {
+    "clientId": "khach_otvdrm_mx0b8mfr",
+    "name": "Khách #8mfr",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1795864305797,
+    "updatedAt": 1795864305797,
+    "messages": [
+      {
+        "id": "msg_1795864305797",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1795864305797
+      }
+    ]
+  },
+  "khach_db5ajd_mx2zxrrn": {
+    "clientId": "khach_db5ajd_mx2zxrrn",
+    "name": "Khách #xrrn",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1796026758364,
+    "updatedAt": 1796026758364,
+    "messages": [
+      {
+        "id": "msg_1796026758364",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1796026758364
+      }
+    ]
+  },
+  "khach_ubo9fu_mx8uq4f2": {
+    "clientId": "khach_ubo9fu_mx8uq4f2",
+    "name": "Khách #q4f2",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1796380764060,
+    "updatedAt": 1796380764060,
+    "messages": [
+      {
+        "id": "msg_1796380764060",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1796380764060
+      }
+    ]
+  },
+  "khach_oc3040_mwyowp0f": {
+    "clientId": "khach_oc3040_mwyowp0f",
+    "name": "Khách #wp0f",
+    "needStaff": false,
+    "online": true,
+    "createdAt": 1796483567741,
+    "updatedAt": 1796483567741,
+    "messages": [
+      {
+        "id": "msg_1796483567741",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1796483567741
+      }
+    ]
+  },
+  "khach_36lhlf_mwyobbbm": {
+    "clientId": "khach_36lhlf_mwyobbbm",
+    "name": "Khách #bbbm",
+    "needStaff": false,
+    "online": false,
+    "createdAt": 1796495379189,
+    "updatedAt": 1796495379189,
+    "messages": [
+      {
+        "id": "msg_1796495379189",
+        "sender": "bot",
+        "text": "Chào bạn đến với Hem Gaming! Chọn nhanh mục bên dưới hoặc nhắn tin để gặp thu ngân nhé.",
+        "timestamp": 1796495379189
+      }
+    ]
+  }
+}
